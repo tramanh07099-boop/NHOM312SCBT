@@ -1,0 +1,1763 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f5f7ff">
+<title>Nhóm 3 | Lớp 12S</title>
+
+<!-- Tailwind và Font chữ cho các trang cá nhân của thành viên -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  // TẮT TÍNH NĂNG RESET CSS CỦA TAILWIND ĐỂ KHÔNG PHÁ VỠ GIAO DIỆN GỐC
+  tailwind.config = {
+    corePlugins: {
+      preflight: false,
+    }
+  }
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Cinzel:wght@600;800&family=Caveat:wght@600;700&family=Comfortaa:wght@600;700&family=Quicksand:wght@500;700&family=Inter:wght@400;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+/* =========================================================
+   CSS GỐC CỦA TRANG CHỦ INDEX
+   ========================================================= */
+:root{--bg:#f5f7ff;--ink:#17213b;--muted:#66708a;--primary:#5147e8;--mint:#dff8ee;--lav:#e8e6ff;--line:#e7e9f4;--white:#fff;--shadow:0 18px 50px #28306417}*,::before,::after{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}.wrap{max-width:1120px;margin:auto;padding:22px 24px}nav,.navlinks,.brand,.actions,.sectionhead,.stats,.stat,.footinner{display:flex;align-items:center}nav,.sectionhead,.footinner{justify-content:space-between;gap:20px}.brand{text-decoration:none;font-weight:800;gap:11px;letter-spacing:-.03em}.mark{display:grid;place-items:center;width:42px;height:42px;border-radius:14px;background:var(--primary);color:white;font-size:20px}.navlinks{gap:25px}.navlinks a{color:var(--muted);font-size:14px;text-decoration:none;font-weight:700}.hero{max-width:1120px;margin:25px auto 0;padding:40px 24px 58px;display:grid;grid-template-columns:1.12fr .88fr;gap:40px;align-items:center}.eyebrow{display:inline-block;background:var(--mint);color:#18745a;padding:8px 13px;border-radius:999px;font-size:12px;letter-spacing:.09em;text-transform:uppercase;font-weight:800}h1{font-size:clamp(42px,6vw,72px);line-height:1.03;letter-spacing:-.065em;margin:22px 0 18px}h1 span{color:var(--primary)}.hero p{max-width:510px;color:var(--muted);font-size:17px}.actions{gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:none;border-radius:13px;padding:12px 16px;text-decoration:none;font-family:inherit;font-weight:700;font-size:13px;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px)}.primary{color:white;background:var(--primary);box-shadow:0 10px 22px #5147e82b}.light{background:white;border:1px solid var(--line)}.art{min-height:330px;position:relative;display:grid;place-items:center}.orbit{position:absolute;width:min(100%,350px);aspect-ratio:1;border:1px dashed #b8b6f5;border-radius:50%;animation:rotate 32s linear infinite}.orbit:before,.orbit:after{content:"";position:absolute;border-radius:50%}.orbit:before{width:18px;height:18px;background:#ffbd69;top:35px;left:45px}.orbit:after{width:13px;height:13px;background:#72d9b5;bottom:30px;right:36px}.herocard{position:relative;width:min(82%,300px);background:white;border-radius:28px;padding:28px;box-shadow:var(--shadow);transform:rotate(-3deg)}.cardtop,.cardfoot{display:flex;align-items:center;justify-content:space-between}.spark{display:grid;place-items:center;width:45px;height:45px;background:var(--lav);border-radius:15px;font-size:23px}.tiny{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}.herocard h2{margin:22px 0 3px;font-size:30px}.herocard p{font-size:13px;margin:0}.avatars{display:flex;margin-top:22px}.avatar{width:37px;height:37px;border:3px solid white;border-radius:50%;margin-right:-7px;object-fit:cover}.cardfoot{margin-top:22px;padding-top:17px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}.cardfoot strong{color:var(--primary)}.stats{max-width:1072px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.stat{background:white;border:1px solid var(--line);border-radius:18px;padding:19px 22px;gap:14px}.staticon{width:43px;height:43px;display:grid;place-items:center;border-radius:14px;background:var(--lav);font-size:20px}.stat:nth-child(2) .staticon{background:var(--mint)}.stat:nth-child(3) .staticon{background:#fff0d9}.stat strong{display:block;font-size:22px;line-height:1.2}.stat span{color:var(--muted);font-size:12px}section.content{max-width:1120px;margin:auto;padding:88px 24px 0}.sectionhead{align-items:end;margin-bottom:26px}.kicker{color:var(--primary);font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase}.sectiontitle{font-size:clamp(29px,4vw,42px);line-height:1.13;letter-spacing:-.05em;margin:8px 0 0}.subtitle{color:var(--muted);font-size:14px;margin:9px 0 0}.search{width:min(100%,280px);position:relative}.search input{width:100%;border:1px solid var(--line);border-radius:13px;background:white;padding:13px 14px 13px 40px;color:var(--ink);outline:none;font:inherit;font-size:13px}.search input:focus{border-color:#a5a0ff;box-shadow:0 0 0 3px #5147e815}.search span{position:absolute;top:9px;left:13px;font-size:19px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.assignment{min-height:215px;display:flex;flex-direction:column;padding:22px;border-radius:20px;background:white;border:1px solid var(--line);transition:.2s}.assignment:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.assignment[hidden]{display:none!important}.assignmenttop{display:flex;align-items:center;justify-content:space-between}.docicon{display:grid;place-items:center;width:45px;height:45px;border-radius:14px;background:#e8f0ff;color:#3971db;font-size:22px}.status{background:var(--mint);color:#18745a;border-radius:999px;padding:5px 9px;font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.04em}.match-badge{display:none;background:var(--lav);color:var(--primary);border-radius:999px;padding:4px 9px;font-size:11px;font-weight:700;margin-bottom:10px;align-self:flex-start}.assignment.content-matched .match-badge{display:inline-block}.assignment h3{font-size:21px;margin:19px 0 3px;letter-spacing:-.035em}.assignment p{color:var(--muted);font-size:13px;margin:0 0 18px}.assignment .btn{margin-top:auto;align-self:flex-start;padding:10px 13px;font-size:12px}.empty{display:none;padding:26px;border-radius:16px;background:white;border:1px dashed #cfd2e7;text-align:center;color:var(--muted)}.team{padding-bottom:86px}.members{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}.member{background:white;border:1px solid var(--line);border-radius:20px;text-align:center;padding:25px 12px 22px;cursor:pointer;transition:.2s}.member:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--primary)}.memberavatar{width:66px;height:66px;margin:0 auto 14px;border-radius:22px;object-fit:cover;display:block}.member h3{font-size:14px;margin:0}.member p{margin:4px 0 0;color:var(--muted);font-size:11px}.footer{background:#20234a;color:#f4f4ff;padding:30px 24px}.footinner{max-width:1072px;margin:auto}.footer p{margin:0;font-size:12px;color:#c5c7e7}.totop{color:white;text-decoration:none;border:1px solid #555981;padding:9px 13px;border-radius:11px;font-size:12px}@keyframes rotate{to{transform:rotate(360deg)}}@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:24px;gap:12px}.art{min-height:310px}.grid{grid-template-columns:repeat(2,1fr)}.members{grid-template-columns:repeat(3,1fr)}.sectionhead{align-items:start;flex-direction:column}.search{width:100%}}@media(max-width:520px){.wrap{padding:16px 18px}.navlinks{gap:14px}.navlinks a{font-size:12px}.hero{padding:28px 20px 40px}.hero p{font-size:15px}.art{min-height:290px}.orbit{width:275px}.herocard{width:255px}.stats{padding:0 18px;grid-template-columns:1fr;gap:10px}.stat{padding:14px 17px}section.content{padding:65px 18px 0}.grid{grid-template-columns:1fr}.assignment{min-height:195px}.members{grid-template-columns:repeat(2,1fr)}.team{padding-bottom:60px}.footinner{align-items:flex-start;flex-direction:column}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+/* =========================================================
+   CSS DỰ PHÒNG KHI MỞ FILE NGOẠI TUYẾN (OFFLINE FALLBACK)
+   ========================================================= */
+.max-w-3xl{max-width:48rem}.max-w-4xl{max-width:56rem}.max-w-2xl{max-width:42rem}.mx-auto{margin-left:auto;margin-right:auto}.px-4{padding-left:1rem;padding-right:1rem}.pb-16{padding-bottom:4rem}.bg-white{background-color:#fff}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.rounded-xl{border-radius:.75rem}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mt-4{margin-top:1rem}.pt-4{padding-top:1rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.font-bold{font-weight:700}.hidden{display:none}.overflow-x-auto{overflow-x:auto}.list-disc{list-style-type:disc}.list-decimal{list-style-type:decimal}.pl-5{padding-left:1.25rem}
+
+/* =========================================================
+   CSS CHO CÁC TRANG CÁ NHÂN & NÚT QUAY LẠI TỐI ƯU
+   ========================================================= */
+.view-screen { display: none; min-height: 100vh; width: 100%; }
+.view-screen.active { display: block; animation: fadeInScreen 0.35s ease forwards; }
+.view-screen:not(#view-home) {
+  padding-top: calc(5rem + env(safe-area-inset-top, 0px));
+}
+@keyframes fadeInScreen {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.back-btn-bar { 
+  position: fixed; 
+  top: max(20px, env(safe-area-inset-top, 20px)); 
+  left: max(20px, env(safe-area-inset-left, 20px)); 
+  z-index: 99999; 
+  display: none;
+}
+
+body.is-member-view .back-btn-bar {
+  display: flex !important;
+}
+
+.btn-back { 
+  background: rgba(15, 23, 42, 0.95); 
+  backdrop-filter: blur(12px); 
+  -webkit-backdrop-filter: blur(12px);
+  color: #fff; 
+  border: 1px solid rgba(255, 255, 255, 0.3); 
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5); 
+  padding: 11px 20px; 
+  border-radius: 99px; 
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-weight: 700; 
+  font-size: 13px; 
+  display: inline-flex; 
+  align-items: center; 
+  gap: 8px; 
+  cursor: pointer; 
+  transition: all 0.25s ease; 
+  user-select: none;
+}
+.btn-back:hover { 
+  transform: translateY(-2px) scale(1.03); 
+  background: #5147e8; 
+  border-color: #7066ff;
+}
+
+@media (max-width: 640px) {
+  .back-btn-bar {
+    top: max(12px, env(safe-area-inset-top, 12px));
+    left: max(12px, env(safe-area-inset-left, 12px));
+  }
+  .btn-back {
+    padding: 8px 14px;
+    font-size: 12px;
+  }
+  .view-screen:not(#view-home) {
+    padding-top: calc(4.25rem + env(safe-area-inset-top, 0px));
+  }
+}
+
+#view-tram-anh { background: #030308; color: #00ffcc; font-family: 'Press Start 2P', cursive; }
+.arcade-cabinet { max-width: 900px; margin: 20px auto; background: #0d0f1d; border: 4px solid #ff007f; border-radius: 20px; box-shadow: 0 0 50px rgba(255,0,127,0.4); padding: 30px; position: relative; overflow: hidden; }
+.scanline { position: absolute; inset: 0; background: repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.15) 0px, rgba(0, 0, 0, 0.15) 1px, transparent 1px, transparent 3px); pointer-events: none; z-index: 2; }
+.cyber-canvas { width: 100%; height: 180px; background: #000; border: 2px solid #00ffcc; border-radius: 10px; display: block; }
+.arcade-btn { width: 48px; height: 48px; border-radius: 50%; border: none; display: inline-grid; place-items: center; font-size: 10px; font-weight: bold; cursor: pointer; box-shadow: 0 5px 0 rgba(0,0,0,0.6); }
+.arcade-btn:active { transform: translateY(3px); box-shadow: 0 2px 0 rgba(0,0,0,0.6); }
+
+#view-hong-giang { background: #0a0606; color: #f3e5ab; font-family: 'Cinzel', serif; position: relative; }
+.projector-beam { position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 100%; max-width: 800px; height: 100%; background: radial-gradient(ellipse at top, rgba(243, 229, 171, 0.15) 0%, transparent 70%); pointer-events: none; }
+.film-canvas-wrap { background: rgba(24, 16, 12, 0.75); border: 1px solid rgba(212, 175, 55, 0.35); border-radius: 20px; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7); }
+
+#view-khanh-ngoc { background: #fbf7f4; color: #3d3434; font-family: 'Caveat', cursive; }
+.flash-overlay { position: fixed; inset: 0; background: #fff; z-index: 99998; opacity: 0; pointer-events: none; transition: opacity 0.1s ease-out; }
+.polaroid-eject { animation: ejectPhoto 1.2s cubic-bezier(0.25, 1, 0.5, 1) forwards; }
+@keyframes ejectPhoto { 0% { transform: translateY(-60px) scale(0.8); opacity: 0; } 100% { transform: translateY(0) scale(1) rotate(-3deg); opacity: 1; } }
+
+#view-bao-linh { background: linear-gradient(180deg, #0b0c1e 0%, #1a1c3b 50%, #2b2d5c 100%); color: #e2e8f0; font-family: 'Comfortaa', cursive; position: relative; overflow-x: hidden; }
+#artCanvas { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 1; cursor: crosshair; touch-action: none; }
+
+#view-phuc-khang { background: #06120b; color: #d1fae5; font-family: 'Space Grotesk', sans-serif; position: relative; overflow-x: hidden; }
+#bioCanvas { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; }
+@keyframes stringVibrate {
+  0%, 100% { transform: translateY(0); }
+  25% { transform: translateY(-3px) scaleY(1.4); }
+  50% { transform: translateY(3px) scaleY(1.4); }
+  75% { transform: translateY(-1.5px) scaleY(1.2); }
+}
+.guitar-plucked { animation: stringVibrate 0.35s ease-out; }
+</style>
+</head>
+<body id="top">
+
+<!-- NÚT QUAY LẠI TOÀN CẦU -->
+<div class="back-btn-bar" id="backBar">
+  <button type="button" class="btn-back" aria-label="Quay lại trang chủ" onclick="showHomeView()">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+    <span>Quay lại trang chủ</span>
+  </button>
+</div>
+
+<!-- ==========================================================================
+     WRAPPER TRANG CHỦ INDEX GỐC
+     ========================================================================== -->
+<div id="view-home" class="view-screen active">
+  <header class="wrap">
+    <nav aria-label="Điều hướng chính">
+      <a class="brand" href="#top" data-scroll-target="top"><span class="mark">✦</span><span style="color:var(--ink)">NHÓM 3 <span style="color:var(--primary)">/</span> 12S</span></a>
+      <div class="navlinks"><a href="#baitap" data-scroll-target="baitap">Bài tập</a><a href="#thanhvien" data-scroll-target="thanhvien">Thành viên</a></div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <span class="eyebrow">✦ Cùng học · Cùng tiến bộ</span>
+        <h1>Xin chào,<br>chúng mình là <span>Nhóm 3.</span></h1>
+        <p>Không gian tổng hợp bài tập và thông tin thành viên của lớp 12S. Chọn bài tập để mở tài liệu và cùng nhau hoàn thành thật tốt nhé!</p>
+        <div class="actions">
+          <a class="btn primary" href="#baitap" data-scroll-target="baitap">📚 Xem bài tập ↗</a>
+          <a class="btn light" href="#thanhvien" data-scroll-target="thanhvien" style="color:var(--ink)">🦄 Gặp các thành viên</a>
+        </div>
+      </div>
+      <div class="art" aria-label="Thẻ giới thiệu Nhóm 3 lớp 12S">
+        <div class="orbit"></div>
+        <div class="herocard">
+          <div class="cardtop"><div class="spark">✦</div><span class="tiny">Our study team</span></div>
+          <h2>Nhóm 3</h2>
+          <p>Lớp 12S · Học tập cùng nhau</p>
+          <div class="avatars">
+            <img class="avatar" src="https://cdn.phototourl.com/member/2026-10-27-902c7cee-7669-4665-92bf-10919dbb9efd.jpg" alt="Trâm Anh" onerror="handleAvatarError(this, 'TA', '#ff007f')">
+            <img class="avatar" src="https://cdn.phototourl.com/member/2026-10-27-4debf0bf-0907-4c33-a069-8fbad011e54f.jpg" alt="Hồng Giang" onerror="handleAvatarError(this, 'HG', '#d97706')">
+            <img class="avatar" src="https://cdn.phototourl.com/member/2026-11-10-c1a6d8b1-3d73-41ea-b5c8-b380c714c705.jpg" alt="Khánh Ngọc" onerror="handleAvatarError(this, 'KN', '#ec4899')">
+            <img class="avatar" src="https://cdn.phototourl.com/member/2026-10-27-7422e723-5a0d-41f2-9ffe-2bfdc0b277fc.jpg" alt="Bảo Linh" onerror="handleAvatarError(this, 'BL', '#6366f1')">
+            <img class="avatar" src="https://cdn.phototourl.com/member/2026-10-27-ca7e1593-30fe-403a-8821-c168596a6f12.jpg" alt="Phúc Khang" onerror="handleAvatarError(this, 'PK', '#10b981')">
+          </div>
+          <div class="cardfoot"><span>Thành viên</span><strong>05 người ↗</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="stats">
+      <div class="stat"><div class="staticon">🎓</div><div><strong>12S</strong><span>Lớp học</span></div></div>
+      <div class="stat"><div class="staticon">📘</div><div><strong>10 bài</strong><span>Danh sách bài tập</span></div></div>
+      <div class="stat"><div class="staticon">👥</div><div><strong>5 bạn</strong><span>Thành viên nhóm</span></div></div>
+    </div>
+
+    <section class="content" id="baitap">
+      <div class="sectionhead">
+        <div>
+          <span class="kicker">Learning corner</span>
+          <h2 class="sectiontitle">Danh sách bài tập</h2>
+          <p class="subtitle">Nhấn vào tài liệu để xem nội dung bài làm hoặc tìm theo tên bài / từ khóa kiến thức.</p>
+        </div>
+        <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Tìm bài tập, DNS, HTML..." aria-label="Tìm bài tập"></label>
+      </div>
+
+      <div class="grid" id="assignmentGrid">
+        <article class="assignment" data-title="Bài 1" data-view="view-bai-1"><div class="assignmenttop"><div class="docicon">▤</div><span class="status">Có bài giải</span></div><h3>Bài 1</h3><p>Chi tiết bài giải</p><span class="match-badge">Khớp nội dung bài học</span><button type="button" class="btn primary" onclick="showMemberView('view-bai-1')">Mở</button></article>
+        <article class="assignment" data-title="Bài 3" data-view="view-bai-3"><div class="assignmenttop"><div class="docicon">▤</div><span class="status">Có bài giải</span></div><h3>Bài 3</h3><p>Chi tiết bài giải</p><span class="match-badge">Khớp nội dung bài học</span><button type="button" class="btn primary" onclick="showMemberView('view-bai-3')">Mở</button></article>
+        <article class="assignment" data-title="Bài 4" data-view="view-bai-4"><div class="assignmenttop"><div class="docicon">▤</div><span class="status">Có bài giải</span></div><h3>Bài 4</h3><p>Chi tiết bài giải</p><span class="match-badge">Khớp nội dung bài học</span><button type="button" class="btn primary" onclick="showMemberView('view-bai-4')">Mở</button></article>
+        <article class="assignment" data-title="Bài 5" data-view="view-bai-5"><div class="assignmenttop"><div class="docicon">▤</div><span class="status">Có bài giải</span></div><h3>Bài 5</h3><p>Chi tiết bài giải</p><span class="match-badge">Khớp nội dung bài học</span><button type="button" class="btn primary" onclick="showMemberView('view-bai-5')">Mở</button></article>
+        <article class="assignment" data-title="Bài 6" data-view="view-bai-6"><div class="assignmenttop"><div class="docicon">▤</div><span class="status">Có bài giải</span></div><h3>Bài 6</h3><p>Chi tiết bài giải</p><span class="match-badge">Khớp nội dung bài học</span><button type="button" class="btn primary" onclick="showMemberView('view-bai-6')">Mở</button></article>
+        <article class="assignment" data-title="Bài 7" data-view="view-bai-7"><div class="assignmenttop"><div class="docicon">▤</div><span class="status">Có bài giải</span></div><h3>Bài 7</h3><p>Chi tiết bài giải</p><span class="match-badge">Khớp nội dung bài học</span><button type="button" class="btn primary" onclick="showMemberView('view-bai-7')">Mở</button></article>
+        <article class="assignment" data-title="Bài 8" data-view="view-bai-8"><div class="assignmenttop"><div class="docicon">▤</div><span class="status">Có bài giải</span></div><h3>Bài 8</h3><p>Chi tiết bài giải</p><span class="match-badge">Khớp nội dung bài học</span><button type="button" class="btn primary" onclick="showMemberView('view-bai-8')">Mở</button></article>
+        <article class="assignment" data-title="Bài 9" data-view="view-bai-9"><div class="assignmenttop"><div class="docicon">▤</div><span class="status">Có bài giải</span></div><h3>Bài 9</h3><p>Chi tiết bài giải</p><span class="match-badge">Khớp nội dung bài học</span><button type="button" class="btn primary" onclick="showMemberView('view-bai-9')">Mở</button></article>
+        <article class="assignment" data-title="Bài 10" data-view="view-bai-10"><div class="assignmenttop"><div class="docicon">▤</div><span class="status">Có bài giải</span></div><h3>Bài 10</h3><p>Chi tiết bài giải</p><span class="match-badge">Khớp nội dung bài học</span><button type="button" class="btn primary" onclick="showMemberView('view-bai-10')">Mở</button></article>
+        <article class="assignment" data-title="Bài 11" data-view="view-bai-11"><div class="assignmenttop"><div class="docicon">▤</div><span class="status">Có bài giải</span></div><h3>Bài 11</h3><p>Chi tiết bài giải</p><span class="match-badge">Khớp nội dung bài học</span><button type="button" class="btn primary" onclick="showMemberView('view-bai-11')">Mở</button></article>
+      </div>
+      <div class="empty" id="emptyState">Không tìm thấy bài tập phù hợp. Thử tìm “Bài 1”, “DNS”, “HTML”...</div>
+    </section>
+
+    <section class="content team" id="thanhvien">
+      <div class="sectionhead">
+        <div>
+          <span class="kicker">Meet the team</span>
+          <h2 class="sectiontitle">Thành viên nhóm</h2>
+          <p class="subtitle">Năm thành viên, một tinh thần đồng đội.</p>
+        </div>
+      </div>
+      <div class="members">
+        <article class="member" tabindex="0" role="button" aria-label="Xem trang cá nhân Trâm Anh" onclick="showMemberView('view-tram-anh')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();showMemberView('view-tram-anh')}">
+          <img class="memberavatar" src="https://cdn.phototourl.com/member/2026-10-27-902c7cee-7669-4665-92bf-10919dbb9efd.jpg" alt="Trâm Anh" onerror="handleAvatarError(this, 'TA', '#ff007f')">
+          <h3>Trâm Anh</h3>
+          <p>Thành viên</p>
+        </article>
+        <article class="member" tabindex="0" role="button" aria-label="Xem trang cá nhân Hồng Giang" onclick="showMemberView('view-hong-giang')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();showMemberView('view-hong-giang')}">
+          <img class="memberavatar" src="https://cdn.phototourl.com/member/2026-10-27-4debf0bf-0907-4c33-a069-8fbad011e54f.jpg" alt="Hồng Giang" onerror="handleAvatarError(this, 'HG', '#d97706')">
+          <h3>Hồng Giang</h3>
+          <p>Thành viên</p>
+        </article>
+        <article class="member" tabindex="0" role="button" aria-label="Xem trang cá nhân Khánh Ngọc" onclick="showMemberView('view-khanh-ngoc')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();showMemberView('view-khanh-ngoc')}">
+          <img class="memberavatar" src="https://cdn.phototourl.com/member/2026-11-10-c1a6d8b1-3d73-41ea-b5c8-b380c714c705.jpg" alt="Khánh Ngọc" onerror="handleAvatarError(this, 'KN', '#ec4899')">
+          <h3>P.H.Khánh Ngọc</h3>
+          <p>Thành viên</p>
+        </article>
+        <article class="member" tabindex="0" role="button" aria-label="Xem trang cá nhân Bảo Linh" onclick="showMemberView('view-bao-linh')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();showMemberView('view-bao-linh')}">
+          <img class="memberavatar" src="https://cdn.phototourl.com/member/2026-10-27-7422e723-5a0d-41f2-9ffe-2bfdc0b277fc.jpg" alt="Bảo Linh" onerror="handleAvatarError(this, 'BL', '#6366f1')">
+          <h3>Bảo Linh</h3>
+          <p>Thành viên</p>
+        </article>
+        <article class="member" tabindex="0" role="button" aria-label="Xem trang cá nhân Phúc Khang" onclick="showMemberView('view-phuc-khang')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();showMemberView('view-phuc-khang')}">
+          <img class="memberavatar" src="https://cdn.phototourl.com/member/2026-10-27-ca7e1593-30fe-403a-8821-c168596a6f12.jpg" alt="Phúc Khang" onerror="handleAvatarError(this, 'PK', '#10b981')">
+          <h3>Phúc Khang</h3>
+          <p>Nhóm trưởng</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footinner">
+      <div><strong>✦ Nhóm 3 · Lớp 12S</strong><p>Học cùng nhau, tiến bộ cùng nhau.</p></div>
+      <a class="totop" href="#top" data-scroll-target="top">↑ Về đầu trang</a>
+    </div>
+  </footer>
+</div>
+
+<!-- ==========================================================================
+     PHẦN HIỂN THỊ BÀI GIẢI CÁC BÀI TẬP (BÀI 1, BÀI 3 - BÀI 11)
+     ========================================================================== -->
+
+<!-- ====== BÀI 1 ====== -->
+<div id="view-bai-1" class="view-screen pt-20 pb-16 px-4">
+  <div class="max-w-3xl mx-auto relative z-10">
+    <h2 class="text-3xl font-bold text-indigo-900 mb-6 border-b-2 border-indigo-100 pb-4">Nội dung Bài 1</h2>
+    
+    <details class="bg-white p-5 rounded-2xl shadow-sm mb-4 border border-indigo-50 group">
+      <summary class="font-bold text-lg text-indigo-700 outline-none list-none [&::-webkit-details-marker]:hidden flex justify-between items-center cursor-pointer select-none">
+        Luyện tập <span class="text-indigo-400 group-open:rotate-180 transition-transform">▼</span>
+      </summary>
+      <div class="mt-4 pt-4 border-t border-indigo-50 text-gray-700 font-sans text-sm leading-relaxed">
+        <p class="font-semibold text-indigo-900 mb-3 bg-indigo-50/80 p-3 rounded-lg border-l-4 border-indigo-500"><strong>Câu hỏi:</strong> Những năng lực trí tuệ nào được thể hiện trong các ứng dụng dịch máy và trợ lý ảo?</p>
+        <ul class="list-disc pl-5 space-y-2 mt-2">
+          <li><strong>Xử lý ngôn ngữ tự nhiên (Natural Language Processing - NLP):</strong> NLP là khả năng của máy tính hiểu, phân tích và tạo ra ngôn ngữ tự nhiên, như tiếng nói hoặc văn bản. Trong ứng dụng dịch máy và trợ lí ảo, NLP giúp máy tính hiểu ý nghĩa của câu và câu trả lời, từ đó có thể dịch hoặc tương tác với người dùng một cách tự nhiên.</li>
+          <li><strong>Học máy (Machine Learning):</strong> Học máy là một phần quan trọng của các ứng dụng dịch máy và trợ lí ảo. Hệ thống học máy được huấn luyện với dữ liệu lớn để cải thiện khả năng dịch và hiểu ngôn ngữ tự nhiên. Học máy cũng giúp trợ lí ảo học từ kinh nghiệm và tương tác với người dùng một cách thông minh hơn theo thời gian.</li>
+          <li><strong>Phân tích ngữ cảnh (Contextual Analysis):</strong> Trong việc dịch và tương tác với người dùng, máy tính cần có khả năng phân tích ngữ cảnh để hiểu ý nghĩa của từng từ, câu và văn bản. Điều này giúp tránh hiểu nhầm và tạo ra các dịch văn bản hoặc câu trả lời phù hợp với tình huống cụ thể.</li>
+          <li><strong>Tính linh hoạt (Flexibility):</strong> Các hệ thống dịch máy và trợ lí ảo cần có khả năng linh hoạt để đối phó với nhiều loại câu hỏi, yêu cầu hoặc tình huống khác nhau từ người dùng. Tính linh hoạt này có thể được đạt được thông qua việc sử dụng các thuật toán và mô hình AI linh hoạt.</li>
+          <li><strong>Giao diện người-máy tương tác (User-Machine Interaction):</strong> Để trở thành một trợ lí ảo hiệu quả, máy tính cần có khả năng tương tác với người dùng một cách tự nhiên và thuận tiện. Các giao diện người-máy tương tác thông minh giúp trợ lí ảo hiểu và đáp ứng nhanh chóng các yêu cầu của người dùng.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="bg-white p-5 rounded-2xl shadow-sm mb-4 border border-indigo-50 group">
+      <summary class="font-bold text-lg text-indigo-700 outline-none list-none [&::-webkit-details-marker]:hidden flex justify-between items-center cursor-pointer select-none">
+        Vận dụng <span class="text-indigo-400 group-open:rotate-180 transition-transform">▼</span>
+      </summary>
+      <div class="mt-4 pt-4 border-t border-indigo-50 text-gray-700 font-sans text-sm leading-relaxed">
+        <p class="font-semibold text-indigo-900 mb-3 bg-indigo-50/80 p-3 rounded-lg border-l-4 border-indigo-500"><strong>Câu hỏi:</strong> Hãy truy cập internet để tìm hiểu về khả năng của các trợ lí ảo Siri (Apple), Alexa (Amazon),...</p>
+        <p class="mt-1">Các trợ lí ảo hiện đại sử dụng Trí tuệ nhân tạo (AI) để nhận diện giọng nói, hiểu ngôn ngữ tự nhiên và hỗ trợ người dùng thực hiện nhiều tác vụ thông minh:</p>
+        
+        <p class="font-bold mt-3 text-gray-900">Siri (Apple):</p>
+        <ul class="list-disc pl-5 space-y-1.5 mt-1">
+          <li>Điều khiển thiết bị và ứng dụng bằng giọng nói (gọi điện, nhắn tin, đặt báo thức, mở ứng dụng, điều chỉnh cài đặt trên iPhone, iPad, Mac...).</li>
+          <li>Tìm kiếm thông tin nhanh, trả lời câu hỏi thường ngày, dự báo thời tiết, chỉ đường qua Apple Maps.</li>
+          <li>Quản lý lịch trình cá nhân, nhắc nhở, ghi chú và điều khiển các thiết bị nhà thông minh tương thích với hệ sinh thái Apple HomeKit.</li>
+          <li>Hỗ trợ dịch thuật cơ bản và tóm tắt/đọc thông báo cho người dùng.</li>
+        </ul>
+
+        <p class="font-bold mt-3 text-gray-900">Alexa (Amazon):</p>
+        <ul class="list-disc pl-5 space-y-1.5 mt-1">
+          <li>Mạnh về điều khiển nhà thông minh (bật/tắt đèn, điều chỉnh nhiệt độ, khóa cửa, camera, loa thông minh Echo...).</li>
+          <li>Phát nhạc, podcast, sách nói, đọc tin tức và cập nhật thông tin thời gian thực.</li>
+          <li>Hỗ trợ mua sắm trực tuyến trên nền tảng Amazon, tạo danh sách mua sắm/việc cần làm và đặt hẹn giờ.</li>
+          <li>Tích hợp nhiều kỹ năng mở rộng (Skills) từ bên thứ ba để chơi trò chơi, tập luyện hoặc kết nối với các dịch vụ khác.</li>
+        </ul>
+
+        <p class="font-bold mt-3 text-gray-900">Một số trợ lí ảo phổ biến khác (ví dụ: Google Assistant, Gemini):</p>
+        <ul class="list-disc pl-5 space-y-1.5 mt-1">
+          <li>Tìm kiếm thông tin chuyên sâu dựa trên nền tảng tìm kiếm của Google, dịch ngôn ngữ, quản lý lịch Google Calendar, gửi email/tin nhắn và điều khiển thiết bị Android cũng như nhà thông minh.</li>
+          <li>Các thế hệ trợ lí AI mới còn có khả năng hội thoại tự nhiên hơn, hỗ trợ soạn thảo văn bản, giải thích kiến thức, lên ý tưởng và thao tác đa phương thức (văn bản, giọng nói, hình ảnh).</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+</div>
+
+<!-- ====== BÀI 3 ====== -->
+<div id="view-bai-3" class="view-screen pt-20 pb-16 px-4">
+  <div class="max-w-3xl mx-auto relative z-10">
+    <h2 class="text-3xl font-bold text-indigo-900 mb-6 border-b-2 border-indigo-100 pb-4">Nội dung Bài 3</h2>
+    
+    <details class="bg-white p-5 rounded-2xl shadow-sm mb-4 border border-indigo-50 group">
+      <summary class="font-bold text-lg text-indigo-700 outline-none list-none [&::-webkit-details-marker]:hidden flex justify-between items-center cursor-pointer select-none">
+        Luyện tập 1 <span class="text-indigo-400 group-open:rotate-180 transition-transform">▼</span>
+      </summary>
+      <div class="mt-4 pt-4 border-t border-indigo-50 text-gray-700 font-sans text-sm leading-relaxed">
+        <p class="font-semibold text-indigo-900 mb-3 bg-indigo-50/80 p-3 rounded-lg border-l-4 border-indigo-500"><strong>Câu hỏi:</strong> Muốn kết nối các máy tính trong phạm vi gia đình thành một mạng, nên dùng loại thiết bị kết nối nào?</p>
+        <p>Để kết nối các máy tính trong phạm vi gia đình thành một mạng, bạn có thể sử dụng một trong những loại thiết bị sau đây:</p>
+        <ul class="list-disc pl-5 space-y-2 mt-2">
+          <li><strong>Router Wi-Fi (Router không dây):</strong> Đây là lựa chọn phổ biến nhất để tạo ra một mạng gia đình. Router Wi-Fi không chỉ cung cấp kết nối internet cho các thiết bị trong gia đình mà còn cho phép chúng kết nối với nhau qua mạng Wi-Fi. Nó cũng có thể có các cổng Ethernet để kết nối các thiết bị có dây như máy tính để bàn, TV thông minh, hoặc máy in.</li>
+          <li><strong>Switch Ethernet:</strong> Nếu bạn có nhu cầu kết nối nhiều thiết bị có dây trong gia đình, bạn có thể sử dụng một switch Ethernet. Switch sẽ cho phép bạn mở rộng cổng Ethernet trên router và kết nối nhiều máy tính hoặc thiết bị có dây khác nhau với mạng.</li>
+          <li><strong>Bộ kết nối Powerline:</strong> Nếu bạn muốn kết nối các thiết bị có dây mà không muốn dây cáp Ethernet chạy qua nhà, bạn có thể sử dụng bộ kết nối Powerline. Bộ kết nối này sử dụng dây điện trong nhà để truyền dữ liệu, cho phép bạn mở rộng mạng mà không cần dây cáp Ethernet.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="bg-white p-5 rounded-2xl shadow-sm mb-4 border border-indigo-50 group">
+      <summary class="font-bold text-lg text-indigo-700 outline-none list-none [&::-webkit-details-marker]:hidden flex justify-between items-center cursor-pointer select-none">
+        Luyện tập 2 <span class="text-indigo-400 group-open:rotate-180 transition-transform">▼</span>
+      </summary>
+      <div class="mt-4 pt-4 border-t border-indigo-50 text-gray-700 font-sans text-sm leading-relaxed">
+        <p class="font-semibold text-indigo-900 mb-3 bg-indigo-50/80 p-3 rounded-lg border-l-4 border-indigo-500"><strong>Câu hỏi:</strong> Máy tính xách tay thường có khả năng kết nối wi-fi nhưng không có SIM để kết nối với Internet. Làm thế nào để kết nối máy tính xách tay với internet thông qua mạng điện thoại di động?</p>
+        <p>Để kết nối máy tính xách tay với Internet thông qua mạng điện thoại di động, bạn có thể sử dụng một trong các phương pháp sau:</p>
+        <ul class="list-disc pl-5 space-y-2 mt-2">
+          <li><strong>Phát Wi-Fi từ điện thoại di động (Mobile Hotspot):</strong> Bật tính năng điểm phát sóng cá nhân (Personal Hotspot / Wi-Fi Hotspot) trên điện thoại đã đăng ký dữ liệu di động (4G/5G), sau đó kết nối máy tính xách tay vào mạng Wi-Fi đó.</li>
+          <li><strong>Sử dụng điện thoại làm modem (USB Tethering / Bluetooth):</strong> Kết nối điện thoại với máy tính xách tay thông qua cáp USB hoặc Bluetooth và bật chế độ chia sẻ kết nối mạng (USB Tethering).</li>
+          <li><strong>Sử dụng thiết bị định tuyến di động (Bộ phát Wi-Fi 4G/5G):</strong> Lắp SIM di động vào thiết bị phát Wi-Fi cầm tay chuyên dụng để phát sóng cho máy tính xách tay truy cập Internet.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="bg-white p-5 rounded-2xl shadow-sm mb-4 border border-indigo-50 group">
+      <summary class="font-bold text-lg text-indigo-700 outline-none list-none [&::-webkit-details-marker]:hidden flex justify-between items-center cursor-pointer select-none">
+        Vận dụng 1 <span class="text-indigo-400 group-open:rotate-180 transition-transform">▼</span>
+      </summary>
+      <div class="mt-4 pt-4 border-t border-indigo-50 text-gray-700 font-sans text-sm leading-relaxed">
+        <p class="font-semibold text-indigo-900 mb-3 bg-indigo-50/80 p-3 rounded-lg border-l-4 border-indigo-500"><strong>Câu hỏi:</strong> Với sự giúp đỡ của thầy cô giáo hãy tìm hiểu xem mạng máy tính của trường em sử dụng các hub, switch, WAP và router như thế nào. Hãy vẽ lại sơ đồ mạng của trường?</p>
+        <ul class="list-disc pl-5 space-y-1.5 mb-3">
+          <li><strong>Router (Bộ định tuyến):</strong> Kết nối trực tiếp với đường truyền Internet của nhà cung cấp dịch vụ (WAN), thực hiện định tuyến và cấp phát địa chỉ IP cho toàn bộ mạng nội bộ của trường.</li>
+          <li><strong>Switch (Bộ chuyển mạch):</strong> Kết nối từ Router để chia mạng có dây tới các phòng máy tính thực hành, phòng giáo viên, máy in và các thiết bị phát sóng không dây (hiện nay Switch đã thay thế hoàn toàn Hub nhờ tốc độ cao và truyền dữ liệu đúng đích).</li>
+          <li><strong>WAP (Wireless Access Point):</strong> Kết nối với Switch qua cáp mạng để phát sóng Wi-Fi phủ sóng cho các phòng học và khuôn viên trường.</li>
+        </ul>
+        <pre class="bg-gray-50 p-3 rounded-lg text-xs font-mono overflow-x-auto">[Internet / WAN] ---- [Router]
+                         |
+                      [Switch]
+                     /   |    \
+                 [PC1] [PC2] [Printer]
+                         |
+          [Wireless Access Point (WAP)]
+                         |
+                 [Laptop / Điện thoại]</pre>
+      </div>
+    </details>
+
+    <details class="bg-white p-5 rounded-2xl shadow-sm mb-4 border border-indigo-50 group">
+      <summary class="font-bold text-lg text-indigo-700 outline-none list-none [&::-webkit-details-marker]:hidden flex justify-between items-center cursor-pointer select-none">
+        Vận dụng 2 <span class="text-indigo-400 group-open:rotate-180 transition-transform">▼</span>
+      </summary>
+      <div class="mt-4 pt-4 border-t border-indigo-50 text-gray-700 font-sans text-sm leading-relaxed">
+        <p class="font-semibold text-indigo-900 mb-3 bg-indigo-50/80 p-3 rounded-lg border-l-4 border-indigo-500"><strong>Câu hỏi:</strong> Trên các xe khách đường dài ngày nay hành khách có thể truy cập internet thông qua wi-fi được không hãy tìm hiểu xem điều này được thực hiện như thế nào?</p>
+        <p>Các xe khách đường dài ngày nay thường có dịch vụ Wi-Fi cho hành khách, giúp họ truy cập Internet trong suốt chuyến đi. Điều này được thực hiện thông qua một hệ thống mạng không dây được cài đặt trên xe. Dưới đây là cách thức mà điều này thường được thực hiện:</p>
+        <ul class="list-disc pl-5 space-y-2 mt-2">
+          <li><strong>Modem di động hoặc thiết bị định tuyến di động:</strong> Trên xe khách, thường có một hoặc nhiều thiết bị định tuyến di động (mobile routers) hoặc modem di động được cài đặt. Những thiết bị này thường được kết nối với mạng di động (3G, 4G, hoặc 5G) thông qua một SIM card từ nhà mạng.</li>
+          <li><strong>Bộ khuếch đại tín hiệu và anten:</strong> Để đảm bảo tín hiệu mạng di động mạnh mẽ và ổn định trong suốt chuyến đi, có thể có các bộ khuếch đại tín hiệu và anten được lắp đặt trên xe.</li>
+          <li><strong>Bộ định tuyến trên xe:</strong> Các xe khách thường được trang bị một hoặc nhiều bộ định tuyến (router) để phát sóng mạng Wi-Fi. Bộ định tuyến này được kết nối với modem di động hoặc thiết bị định tuyến di động và tạo ra một mạng Wi-Fi mà hành khách có thể kết nối từ các thiết bị của họ như điện thoại thông minh, máy tính bảng hoặc máy tính xách tay.</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+</div>
+
+<!-- ====== BÀI 4 ====== -->
+<div id="view-bai-4" class="view-screen pt-20 pb-16 px-4">
+  <div class="max-w-3xl mx-auto relative z-10">
+    <h2 class="text-3xl font-bold text-indigo-900 mb-6 border-b-2 border-indigo-100 pb-4">Nội dung Bài 4</h2>
+    
+    <details class="bg-white p-5 rounded-2xl shadow-sm mb-4 border border-indigo-50 group">
+      <summary class="font-bold text-lg text-indigo-700 outline-none list-none [&::-webkit-details-marker]:hidden flex justify-between items-center cursor-pointer select-none">
+        Luyện tập 1 <span class="text-indigo-400 group-open:rotate-180 transition-transform">▼</span>
+      </summary>
+      <div class="mt-4 pt-4 border-t border-indigo-50 text-gray-700 font-sans text-sm leading-relaxed">
+        <p class="font-semibold text-indigo-900 mb-3 bg-indigo-50/80 p-3 rounded-lg border-l-4 border-indigo-500"><strong>Câu hỏi:</strong> Hãy quan sát việc gọi điện thoại bằng máy bàn. Những hành động và sự kiện xảy ra khi gọi điện thoại như nhấc ống nghe, quay số, phát nhạc chờ, reo chuông, báo lỗi, nói chuyện, kết thúc cuộc gọi đều phải theo một quy tắc chặt chẽ. Hãy kể ra các quy tắc đó để làm rõ giao thức gọi điện thoại.</p>
+        <p>Quy trình gọi điện thoại bằng máy bàn tuân theo các quy tắc cụ thể, tương tự như một giao thức trong mạng máy tính. Dưới đây là các quy tắc chính:</p>
+        <ul class="list-disc pl-5 space-y-2 mt-2">
+          <li><strong>Nhấc ống nghe:</strong> Bước này bắt đầu khi người dùng nhấc ống nghe từ vị trí treo (hoặc ống nghe đặt trên máy). Hành động này gửi một tín hiệu tới trung tâm dịch vụ điện thoại (trung tâm chuyển mạch) để bắt đầu một cuộc gọi mới.</li>
+          <li><strong>Quay số:</strong> Người dùng quay các số điện thoại mong muốn trên bàn phím số của điện thoại. Mỗi số được quay tạo ra một tín hiệu điện thoại tương ứng.</li>
+          <li><strong>Phát nhạc chờ (nếu cần):</strong> Trong một số trường hợp, khi đang chờ máy bên kia nhận cuộc gọi, người gọi có thể nghe phát nhạc chờ hoặc thông báo khác. Điều này đảm bảo rằng người gọi biết cuộc gọi đang được xử lý.</li>
+          <li><strong>Reo chuông (nếu máy bên kia nhấc ống):</strong> Nếu máy bên kia nhấc ống trong quá trình gọi, điện thoại của người gọi sẽ reo chuông để báo hiệu rằng cuộc gọi đã được kết nối và người nhận đã nhấc ống.</li>
+          <li><strong>Nói chuyện:</strong> Sau khi cuộc gọi đã được kết nối và hai bên đã nhấc ống, họ có thể bắt đầu nói chuyện.</li>
+          <li><strong>Kết thúc cuộc gọi:</strong> Khi cuộc trò chuyện kết thúc, người gọi có thể đặt ống nghe vào vị trí treo hoặc nhấn nút kết thúc cuộc gọi trên điện thoại để kết thúc cuộc gọi.</li>
+          <li><strong>Báo lỗi (nếu có):</strong> Trong trường hợp có lỗi xảy ra trong quá trình gọi điện thoại, điện thoại có thể phát ra các tín hiệu báo lỗi như âm thanh kêu hoặc thông báo trên màn hình.</li>
+        </ul>
+        <p class="mt-2 text-gray-600 italic">Các quy tắc này giúp đảm bảo rằng việc gọi điện thoại diễn ra một cách mạch lạc và đáng tin cậy, tương tự như các giao thức trong mạng máy tính đảm bảo truyền dữ liệu một cách tin cậy và hiệu quả.</p>
+      </div>
+    </details>
+
+    <details class="bg-white p-5 rounded-2xl shadow-sm mb-4 border border-indigo-50 group">
+      <summary class="font-bold text-lg text-indigo-700 outline-none list-none [&::-webkit-details-marker]:hidden flex justify-between items-center cursor-pointer select-none">
+        Luyện tập 2 <span class="text-indigo-400 group-open:rotate-180 transition-transform">▼</span>
+      </summary>
+      <div class="mt-4 pt-4 border-t border-indigo-50 text-gray-700 font-sans text-sm leading-relaxed space-y-3">
+        <p class="font-semibold text-indigo-900 mb-3 bg-indigo-50/80 p-3 rounded-lg border-l-4 border-indigo-500"><strong>Câu hỏi:</strong> Xác định địa chỉ IP tương ứng ở dạng thập phân và dạng nhị phân.</p>
+        <img src="https://cdn.phototourl.com/member/2026-11-10-9208fa61-df65-4a0d-a634-ee82c08683fb.jpg" alt="Minh hoạ Bài 4" onerror="this.style.display='none'" class="rounded-lg max-w-full h-auto shadow-sm">
+        <div class="bg-gray-50 p-4 rounded-xl border border-gray-200 space-y-2 text-xs">
+          <p class="font-bold text-indigo-900">Quy tắc quy đổi địa chỉ IPv4 (32 bit chia thành 4 byte / octet, mỗi octet 8 bit):</p>
+          <div class="overflow-x-auto">
+            <table class="w-full border-collapse text-left font-mono">
+              <thead>
+                <tr class="border-b border-gray-300 text-indigo-900">
+                  <th class="py-1.5 pr-3">Dạng thập phân</th>
+                  <th class="py-1.5">Dạng nhị phân (32 bit)</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-gray-200">
+                <tr>
+                  <td class="py-1.5 pr-3 font-semibold">192.168.1.1</td>
+                  <td class="py-1.5">11000000 10101000 00000001 00000001</td>
+                </tr>
+                <tr>
+                  <td class="py-1.5 pr-3 font-semibold">172.16.254.1</td>
+                  <td class="py-1.5">10101100 00010000 11111110 00000001</td>
+                </tr>
+                <tr>
+                  <td class="py-1.5 pr-3 font-semibold">10.0.0.1</td>
+                  <td class="py-1.5">00001010 00000000 00000000 00000001</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </details>
+
+    <details class="bg-white p-5 rounded-2xl shadow-sm mb-4 border border-indigo-50 group">
+      <summary class="font-bold text-lg text-indigo-700 outline-none list-none [&::-webkit-details-marker]:hidden flex justify-between items-center cursor-pointer select-none">
+        Vận dụng 1 <span class="text-indigo-400 group-open:rotate-180 transition-transform">▼</span>
+      </summary>
+      <div class="mt-4 pt-4 border-t border-indigo-50 text-gray-700 font-sans text-sm leading-relaxed">
+        <div class="font-semibold text-indigo-900 mb-3 bg-indigo-50/80 p-3 rounded-lg border-l-4 border-indigo-500">
+          <strong>Câu hỏi:</strong> Hãy tìm hiểu giao thức tên miền DNS theo các gợi ý sau:
+          <ul class="list-disc pl-5 mt-1 font-normal">
+            <li>Lợi ích của việc dùng tên miền thay thế cho địa chỉ IP.</li>
+            <li>Các lớp tên miền.</li>
+            <li>Tổ chức nào phụ trách việc cấp tên miền ở Việt Nam.</li>
+          </ul>
+        </div>
+        <p class="font-bold">Lợi ích của việc sử dụng tên miền thay thế cho địa chỉ IP:</p>
+        <ul class="list-disc pl-5 space-y-2 mt-2">
+          <li><strong>Dễ nhớ:</strong> Tên miền thường dễ nhớ hơn các địa chỉ IP dài và phức tạp.</li>
+          <li><strong>Phân cấp:</strong> Tên miền có thể được tổ chức theo cấp độ, từ tên miền cấp cao nhất (top-level domain) đến tên miền cấp thấp hơn, giúp dễ dàng quản lý và nhận diện.</li>
+          <li><strong>Linh hoạt:</strong> Khi cần thay đổi địa chỉ IP của một tài nguyên trên mạng, chỉ cần cập nhật một bản ghi DNS thay vì phải thay đổi tất cả các tham chiếu đến địa chỉ IP.</li>
+        </ul>
+        <p class="font-bold mt-4">Các lớp tên miền:</p>
+        <ul class="list-disc pl-5 space-y-2 mt-2">
+          <li><strong>Top-Level Domain (TLD):</strong> Là phần cuối cùng của tên miền, như ".com", ".org", ".net", ".edu", ".vn"...</li>
+          <li><strong>Second-Level Domain (SLD):</strong> Là phần trước TLD, thường là tên của tổ chức, công ty, hoặc cá nhân, như "example" trong "example.com".</li>
+          <li><strong>Subdomain:</strong> Là các phần con của tên miền, được thêm vào trước SLD, như "blog.example.com", "mail.example.com".</li>
+        </ul>
+        <p class="font-bold mt-4">Tổ chức phụ trách việc cấp tên miền ở Việt Nam:</p>
+        <p class="mt-1">Tại Việt Nam, việc quản lý và cấp phát tài nguyên Internet thuộc trách nhiệm của <strong>Trung tâm Internet Việt Nam (VNNIC)</strong> – đơn vị sự nghiệp công lập trực thuộc trực tiếp <strong>Bộ Thông tin và Truyền thông</strong>.</p>
+        <p class="mt-1">VNNIC là tổ chức chính thức quản lý, duy trì và cấp phát tên miền quốc gia cấp cao nhất ".vn" cũng như các tên miền cấp thấp hơn dưới ".vn".</p>
+      </div>
+    </details>
+
+    <details class="bg-white p-5 rounded-2xl shadow-sm mb-4 border border-indigo-50 group">
+      <summary class="font-bold text-lg text-indigo-700 outline-none list-none [&::-webkit-details-marker]:hidden flex justify-between items-center cursor-pointer select-none">
+        Vận dụng 2 <span class="text-indigo-400 group-open:rotate-180 transition-transform">▼</span>
+      </summary>
+      <div class="mt-4 pt-4 border-t border-indigo-50 text-gray-700 font-sans text-sm leading-relaxed">
+        <p class="font-semibold text-indigo-900 mb-3 bg-indigo-50/80 p-3 rounded-lg border-l-4 border-indigo-500"><strong>Câu hỏi:</strong> Giao thức ICMP (Internet Control Message Protocol) cho phép gửi một yêu cầu đến một máy tính khác, một thiết bị mạng hay một ứng dụng trên mạng để lấy thông tin phản hồi. Một trong các ứng dụng của giao thức này là lệnh ping của hệ điều hành giúp kiểm tra máy tính của em có được kết nối với một máy tính hay một thiết bị mạng hay không. Hãy tìm hiểu lệnh ping và thử nghiệm sử dụng lệnh này.</p>
+        <p><strong>Ping</strong> là một công cụ được sử dụng để kiểm tra kết nối mạng giữa hai thiết bị bằng cách gửi các gói tin ICMP Echo Request và chờ đợi các gói tin ICMP Echo Reply phản hồi từ thiết bị đích. Thời gian phản hồi (ping latency) là thời gian mà một gói tin mất để đi từ máy gửi đến máy nhận và quay lại, thường được đo bằng mili giây (ms).</p>
+        <p class="mt-2">Để thực hiện lệnh ping trên hệ điều hành Windows hoặc Linux, bạn có thể mở cửa sổ dòng lệnh và nhập lệnh ping theo cú pháp:</p>
+        <pre class="bg-gray-50 p-3 rounded-lg text-xs font-mono mt-1">ping [địa chỉ IP hoặc tên miền]</pre>
+        <p class="mt-2">Ví dụ:</p>
+        <pre class="bg-gray-50 p-3 rounded-lg text-xs font-mono mt-1">ping www.google.com</pre>
+      </div>
+    </details>
+  </div>
+</div>
+
+<!-- ====== BÀI 5 ====== -->
+<div id="view-bai-5" class="view-screen pt-20 pb-16 px-4">
+  <div class="max-w-3xl mx-auto relative z-10">
+    <h2 class="text-3xl font-bold text-indigo-900 mb-6 border-b-2 border-indigo-100 pb-4">Nội dung Bài 5</h2>
+    
+    <details class="bg-white p-5 rounded-2xl shadow-sm mb-4 border border-indigo-50 group">
+      <summary class="font-bold text-lg text-indigo-700 outline-none list-none [&::-webkit-details-marker]:hidden flex justify-between items-center cursor-pointer select-none">
+        Luyện tập 1 <span class="text-indigo-400 group-open:rotate-180 transition-transform">▼</span>
+      </summary>
+      <div class="mt-4 pt-4 border-t border-indigo-50 text-gray-700 font-sans text-sm leading-relaxed">
+        <div class="font-semibold text-indigo-900 mb-3 bg-indigo-50/80 p-3 rounded-lg border-l-4 border-indigo-500">
+          <strong>Câu hỏi:</strong> Lập các nhóm, mỗi nhóm hai máy tính (gọi là máy A và máy B) thực hành chia sẻ thư mục. Trên mỗi máy tính, hãy tạo một thư mục, có ít nhất một thư mục con và một số tệp văn bản.
+          <ul class="list-disc pl-5 mt-1 font-normal">
+            <li>a) Máy A chia sẻ tệp và thư mục với quyền read. Máy B kiểm tra lại việc sử dụng các tệp chia sẻ để thấy có thể đọc nhưng không thể sửa.</li>
+            <li>b) Máy A thiết lập lại chế độ chia sẻ với quyền read/write. Máy B kiểm tra lại việc sử dụng các tệp chia sẻ để thấy có thể đọc và sửa được.</li>
+            <li>c) Máy A hủy bỏ chia sẻ. Máy B kiểm tra để thấy rằng không còn được chia sẻ.</li>
+            <li>d) Đảo vai trò, máy B thực hiện các chế độ chia sẻ và máy A kiểm tra.</li>
+          </ul>
+        </div>
+        <p class="font-bold">Quy trình thực hiện các bước theo yêu cầu:</p>
+        <p class="mt-1 font-semibold">1. Lập các nhóm:</p>
+        <ul class="list-disc pl-5 space-y-1">
+          <li>Nhóm 1: Máy A1 và Máy B1</li>
+          <li>Nhóm 2: Máy A2 và Máy B2</li>
+        </ul>
+        <p class="mt-3 font-semibold">2. Thực hiện thực hành:</p>
+        <p class="mt-1"><strong>a) Máy A chia sẻ tệp và thư mục với quyền read:</strong></p>
+        <p class="text-xs text-gray-600 pl-4">Trên Máy A1: Tạo một thư mục và thêm vào ít nhất một tệp văn bản. Chia sẻ thư mục với quyền read.<br>Trên Máy B1: Kết nối đến máy A1 và truy cập vào thư mục chia sẻ. Kiểm tra xem các tệp có thể đọc được nhưng không thể sửa được.</p>
+        <p class="mt-2"><strong>b) Máy A thiết lập lại chế độ chia sẻ với quyền read/write:</strong></p>
+        <p class="text-xs text-gray-600 pl-4">Trên Máy A1: Chỉnh sửa cài đặt chia sẻ để cung cấp quyền read/write.<br>Trên Máy B1: Kiểm tra lại việc sử dụng các tệp chia sẻ để thấy có thể đọc và sửa được.</p>
+        <p class="mt-2"><strong>c) Máy A hủy bỏ chia sẻ:</strong></p>
+        <p class="text-xs text-gray-600 pl-4">Trên Máy A1: Hủy bỏ chia sẻ thư mục.<br>Trên Máy B1: Kiểm tra để thấy rằng thư mục không còn được chia sẻ nữa.</p>
+        <p class="mt-2"><strong>d) Đảo vai trò:</strong> Thực hiện tương tự như trên nhưng lần này Máy B2 chia sẻ và Máy A2 kiểm tra.</p>
+      </div>
+    </details>
+
+    <details class="bg-white p-5 rounded-2xl shadow-sm mb-4 border border-indigo-50 group">
+      <summary class="font-bold text-lg text-indigo-700 outline-none list-none [&::-webkit-details-marker]:hidden flex justify-between items-center cursor-pointer select-none">
+        Luyện tập 2 <span class="text-indigo-400 group-open:rotate-180 transition-transform">▼</span>
+      </summary>
+      <div class="mt-4 pt-4 border-t border-indigo-50 text-gray-700 font-sans text-sm leading-relaxed">
+        <p class="font-semibold text-indigo-900 mb-3 bg-indigo-50/80 p-3 rounded-lg border-l-4 border-indigo-500"><strong>Câu hỏi:</strong> Thực hành chia sẻ máy in theo từng cặp hai nhóm học sinh. Nhóm 1 chia sẻ máy in để nhóm hai sử dụng, sau đó đổi lại vai trò.</p>
+        <p>Để thực hiện thực hành chia sẻ máy in giữa hai nhóm học sinh, các bước cần thực hiện như sau:</p>
+        <ul class="list-disc pl-5 space-y-2 mt-2">
+          <li><strong>Bước 1: Chuẩn bị máy in và máy tính</strong><br>Nhóm 1: Máy in của nhóm 1, một máy tính của nhóm 1 để chia sẻ máy in.<br>Nhóm 2: Một máy tính của nhóm 2 để sử dụng máy in.</li>
+          <li><strong>Bước 2: Chia sẻ máy in</strong><br>Nhóm 1: Trên máy tính của nhóm 1, chia sẻ máy in sao cho máy tính của nhóm 2 có thể truy cập và sử dụng được.<br>Nhóm 2: Kết nối máy tính của nhóm 2 đến máy in đã được chia sẻ từ nhóm 1.</li>
+          <li><strong>Bước 3: Sử dụng máy in</strong><br>Nhóm 2 sử dụng máy tính của mình để in các tài liệu hoặc hình ảnh bằng máy in đã được chia sẻ từ nhóm 1.</li>
+          <li><strong>Bước 4: Đổi vai trò</strong> Sau khi nhóm 2 sử dụng xong, đảo vai trò giữa hai nhóm.</li>
+          <li><strong>Bước 5: Thực hiện lại từ đầu</strong> Nhóm 2 chia sẻ máy in từ máy tính của mình để nhóm 1 sử dụng và ngược lại.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="bg-white p-5 rounded-2xl shadow-sm mb-4 border border-indigo-50 group">
+      <summary class="font-bold text-lg text-indigo-700 outline-none list-none [&::-webkit-details-marker]:hidden flex justify-between items-center cursor-pointer select-none">
+        Vận dụng <span class="text-indigo-400 group-open:rotate-180 transition-transform">▼</span>
+      </summary>
+      <div class="mt-4 pt-4 border-t border-indigo-50 text-gray-700 font-sans text-sm leading-relaxed">
+        <p class="font-semibold text-indigo-900 mb-3 bg-indigo-50/80 p-3 rounded-lg border-l-4 border-indigo-500"><strong>Câu hỏi:</strong> Về phương diện lưu trữ, có thể xem toàn bộ đĩa là thư mục lớn nhất chứa các thư mục khác. Có thể chia sẻ toàn bộ đĩa giống như chia sẻ thư mục. Để chia sẻ đĩa cần nháy nút phải chuột vào biểu tượng đĩa, chọn properties rồi thực hiện chia sẻ. Hãy tìm hiểu và thực hiện việc chia sẻ toàn bộ một đĩa.</p>
+        <p class="font-bold">Thực hiện việc chia sẻ toàn bộ một đĩa trên Windows:</p>
+        <ul class="list-disc pl-5 space-y-2 mt-2">
+          <li><strong>Chuẩn bị:</strong> Đảm bảo bạn đã đăng nhập vào máy tính với quyền quản trị. Kiểm tra đĩa mà bạn muốn chia sẻ.</li>
+          <li><strong>Chia sẻ đĩa:</strong>
+            <ul class="list-[circle] pl-5 mt-1 space-y-1 text-xs">
+              <li>Nhấp chuột phải vào biểu tượng đĩa mà bạn muốn chia sẻ (thường là ổ đĩa C: hoặc D:).</li>
+              <li>Chọn "Properties" từ menu xuất hiện.</li>
+              <li>Trong cửa sổ Properties, chọn tab "Sharing".</li>
+              <li>Nhấn vào nút "Advanced Sharing...".</li>
+              <li>Trong cửa sổ mới xuất hiện, đánh dấu vào hộp "Share this folder".</li>
+              <li>Đặt tên chia sẻ (Share name) cho đĩa, ví dụ "Drive_Share".</li>
+              <li>Nhấn "Permissions" để cấu hình quyền truy cập cho người dùng trên mạng.</li>
+              <li>Sau khi cấu hình xong, nhấn "OK" để đóng cửa sổ Permissions, sau đó nhấn "OK" một lần nữa để hoàn tất việc chia sẻ đĩa.</li>
+            </ul>
+          </li>
+          <li><strong>Kiểm tra trên mạng:</strong> Trên máy tính khác trong cùng mạng LAN, mở File Explorer và nhập địa chỉ <code>\\[địa chỉ IP hoặc tên máy tính chứa đĩa chia sẻ]\[tên chia sẻ]</code> vào thanh địa chỉ và nhấn Enter để truy cập.</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+</div>
+
+<!-- ====== BÀI 6 ====== -->
+<div id="view-bai-6" class="view-screen pt-20 pb-16 px-4">
+  <div class="max-w-3xl mx-auto relative z-10">
+    <h2 class="text-3xl font-bold text-indigo-900 mb-6 border-b-2 border-indigo-100 pb-4">Nội dung Bài 6</h2>
+    
+    <details class="bg-white p-5 rounded-2xl shadow-sm mb-4 border border-indigo-50 group">
+      <summary class="font-bold text-lg text-indigo-700 outline-none list-none [&::-webkit-details-marker]:hidden flex justify-between items-center cursor-pointer select-none">
+        Luyện tập 1 <span class="text-indigo-400 group-open:rotate-180 transition-transform">▼</span>
+      </summary>
+      <div class="mt-4 pt-4 border-t border-indigo-50 text-gray-700 font-sans text-sm leading-relaxed">
+        <p class="font-semibold text-indigo-900 mb-3 bg-indigo-50/80 p-3 rounded-lg border-l-4 border-indigo-500"><strong>Câu hỏi:</strong> Hãy kể về một trải nghiệm giao tiếp trong không gian mạng mà em từng tham gia.</p>
+        <p>Em đã từng trải qua một tình huống nhắn tin trên Facebook để trao đổi bài tập với một người bạn cùng lớp. Trong trường hợp này, chúng em đều đang học cùng một môn học và có bài tập cần làm, nhưng do lịch trình bận rộn nên không thể gặp mặt trực tiếp để thảo luận.</p>
+        <p class="mt-2">Thay vì sử dụng email hoặc tin nhắn văn bản thông thường, chúng em quyết định sử dụng tính năng nhắn tin trên Facebook để trao đổi ý kiến và giúp đỡ nhau về các bài tập.</p>
+        <p class="mt-2">Trong cuộc trò chuyện, chúng em đã chia sẻ các câu hỏi và thắc mắc liên quan đến bài tập, trao đổi ý kiến về cách giải quyết và giúp đỡ nhau vượt qua các khó khăn trong quá trình làm bài. Bằng cách này, chúng em có thể hỗ trợ lẫn nhau một cách thuận tiện và linh hoạt mà không cần phải gặp mặt trực tiếp.</p>
+        <p class="mt-2">Cuộc trò chuyện qua tin nhắn trên Facebook đã giúp chúng em hoàn thành bài tập một cách hiệu quả, đồng thời tạo ra một môi trường học tập cộng đồng và hỗ trợ lẫn nhau. Đây là một ví dụ minh họa cho sự linh hoạt và tiện lợi của việc sử dụng các phương tiện truyền thông xã hội để giao tiếp và học tập.</p>
+      </div>
+    </details>
+
+    <details class="bg-white p-5 rounded-2xl shadow-sm mb-4 border border-indigo-50 group">
+      <summary class="font-bold text-lg text-indigo-700 outline-none list-none [&::-webkit-details-marker]:hidden flex justify-between items-center cursor-pointer select-none">
+        Luyện tập 2 <span class="text-indigo-400 group-open:rotate-180 transition-transform">▼</span>
+      </summary>
+      <div class="mt-4 pt-4 border-t border-indigo-50 text-gray-700 font-sans text-sm leading-relaxed">
+        <p class="font-semibold text-indigo-900 mb-3 bg-indigo-50/80 p-3 rounded-lg border-l-4 border-indigo-500"><strong>Câu hỏi:</strong> Hãy nêu một vài ví dụ minh họa cho việc vận dụng các lợi ích của giao tiếp trong không gian mạng để tạo sự tiện lợi cho công việc hoặc cuộc sống.</p>
+        <p class="font-bold">Một số ví dụ minh họa cho việc vận dụng các lợi ích của giao tiếp trong không gian mạng để tạo sự tiện lợi cho công việc hoặc cuộc sống:</p>
+        <ul class="list-disc pl-5 space-y-2 mt-2">
+          <li><strong>Học trực tuyến:</strong> Việc tham gia các khóa học trực tuyến qua các nền tảng giáo dục như Coursera, Udemy, hay Khan Academy giúp mọi người tiếp cận kiến thức linh hoạt từ bất kỳ đâu, mọi lúc mọi nơi.</li>
+          <li><strong>Làm việc từ xa:</strong> Công nghệ giao tiếp như email, tin nhắn, và cuộc họp trực tuyến như Zoom hay Microsoft Teams cho phép nhân viên làm việc từ xa mà vẫn giao tiếp và làm việc cùng nhau hiệu quả.</li>
+          <li><strong>Mua sắm trực tuyến:</strong> Các nền tảng mua sắm trực tuyến như Amazon, eBay, và Lazada cung cấp sự thuận tiện cho việc mua sắm mọi thứ từ quần áo, đồ điện tử, đến đồ gia dụng mà không cần ra ngoài tốn thời gian.</li>
+          <li><strong>Giao tiếp với người thân và bạn bè:</strong> Ứng dụng nhắn tin và gọi video như Messenger, WhatsApp, và Skype cho phép liên lạc với người thân, bạn bè ở xa dễ dàng, tiết kiệm chi phí và thời gian di chuyển.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="bg-white p-5 rounded-2xl shadow-sm mb-4 border border-indigo-50 group">
+      <summary class="font-bold text-lg text-indigo-700 outline-none list-none [&::-webkit-details-marker]:hidden flex justify-between items-center cursor-pointer select-none">
+        Vận dụng <span class="text-indigo-400 group-open:rotate-180 transition-transform">▼</span>
+      </summary>
+      <div class="mt-4 pt-4 border-t border-indigo-50 text-gray-700 font-sans text-sm leading-relaxed">
+        <p class="font-semibold text-indigo-900 mb-3 bg-indigo-50/80 p-3 rounded-lg border-l-4 border-indigo-500"><strong>Câu hỏi:</strong> Chọn một tình huống giả định trong học tập hoặc trong cuộc sống, ví dụ như bị ốm cần mượn vở của bạn để chép bài,… Hãy viết một thư điện tử gửi cho bạn để trao đổi tình huống đó.</p>
+        <div class="bg-gray-50 p-4 rounded-xl border border-gray-200 font-mono text-xs space-y-2">
+          <p class="font-bold text-indigo-700">Subject: Yêu cầu Mượn Vở Trong Tình Huống Khẩn Cấp</p>
+          <p>Chào bạn,</p>
+          <p>Mình viết email này để xin lỗi vì đã phải làm phiền bạn, nhưng mình đang gặp phải một tình huống khẩn cấp và cần sự giúp đỡ của bạn.</p>
+          <p>Như bạn biết, mình đã bị ốm suốt mấy ngày qua và không thể đến trường được. Vào ngày mai, lịch thi của chúng ta sẽ diễn ra và mình muốn mượn vở ghi của bạn để chuẩn bị cho bài kiểm tra. Vì vậy, mình muốn hỏi bạn liệu có thể mượn vở của bạn được không? Mình sẽ giữ gìn nó cẩn thận và sẽ trả lại ngay sau khi sử dụng xong.</p>
+          <p>Rất mong bạn có thể cho mình mượn vở. Nếu bạn đồng ý, hãy trả lời cho mình biết nhé! Cảm ơn bạn rất nhiều. Mong sớm nhận được phản hồi từ bạn.</p>
+          <p>Trân trọng,<br>[Tên của bạn]</p>
+        </div>
+      </div>
+    </details>
+  </div>
+</div>
+
+<!-- ====== BÀI 7 ====== -->
+<div id="view-bai-7" class="view-screen pt-20 pb-16 px-4">
+  <div class="max-w-3xl mx-auto relative z-10">
+    <h2 class="text-3xl font-bold text-indigo-900 mb-6 border-b-2 border-indigo-100 pb-4">Nội dung Bài 7</h2>
+    
+    <details class="bg-white p-5 rounded-2xl shadow-sm mb-4 border border-indigo-50 group">
+      <summary class="font-bold text-lg text-indigo-700 outline-none list-none [&::-webkit-details-marker]:hidden flex justify-between items-center cursor-pointer select-none">
+        Luyện tập 1 <span class="text-indigo-400 group-open:rotate-180 transition-transform">▼</span>
+      </summary>
+      <div class="mt-4 pt-4 border-t border-indigo-50 text-gray-700 font-sans text-sm leading-relaxed">
+        <p class="font-semibold text-indigo-900 mb-3 bg-indigo-50/80 p-3 rounded-lg border-l-4 border-indigo-500"><strong>Câu hỏi:</strong> Tìm ví dụ về phần tử HTML không thể lồng, tức là không thể có quan hệ cha con trong cây thông tin của trang web.</p>
+        <p class="mb-2">Các <strong>phần tử rỗng (void elements)</strong> trong HTML như <code>&lt;img&gt;</code>, <code>&lt;br&gt;</code>, <code>&lt;hr&gt;</code>, <code>&lt;meta&gt;</code>, <code>&lt;input&gt;</code> chỉ có thẻ mở mà không có thẻ đóng, không chứa nội dung hay phần tử con bên trong nên <strong>không thể lồng phần tử khác làm con của nó</strong> trong cây thông tin (DOM).</p>
+        <p class="mb-2">Ví dụ minh họa với thẻ <code>&lt;img&gt;</code>:</p>
+        <pre class="bg-gray-50 p-3 rounded-lg text-xs font-mono overflow-x-auto">&lt;!DOCTYPE html&gt;
+&lt;html lang="vi"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Phần tử img&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;img src="example.jpg" alt="Mô tả hình ảnh"&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+      </div>
+    </details>
+
+    <details class="bg-white p-5 rounded-2xl shadow-sm mb-4 border border-indigo-50 group">
+      <summary class="font-bold text-lg text-indigo-700 outline-none list-none [&::-webkit-details-marker]:hidden flex justify-between items-center cursor-pointer select-none">
+        Luyện tập 2 <span class="text-indigo-400 group-open:rotate-180 transition-transform">▼</span>
+      </summary>
+      <div class="mt-4 pt-4 border-t border-indigo-50 text-gray-700 font-sans text-sm leading-relaxed">
+        <p class="font-semibold text-indigo-900 mb-3 bg-indigo-50/80 p-3 rounded-lg border-l-4 border-indigo-500"><strong>Câu hỏi:</strong> Chọn một văn bản đơn giản soạn thảo tệp HTML để hiển thị nội dung văn bản đó vẽ cây thông tin các phần tử HTML của trang web vừa soạn thảo.</p>
+        <pre class="bg-gray-50 p-3 rounded-lg text-xs font-mono overflow-x-auto">&lt;!DOCTYPE html&gt;
+&lt;html lang="vi"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Văn bản về sen&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;p&gt;"Trong đầm gì đẹp bằng sen, lá xanh bông trắng lại chen nhị vàng."&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+        <p class="font-bold mt-3">Cây thông tin:</p>
+        <pre class="bg-gray-50 p-3 rounded-lg text-xs font-mono overflow-x-auto">&lt;html&gt;
+  |
+  ├── &lt;head&gt;
+  |     |
+  |     ├── &lt;meta charset="UTF-8"&gt;
+  |     ├── &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  |     └── &lt;title&gt;Văn bản về sen&lt;/title&gt;
+  |
+  └── &lt;body&gt;
+        |
+        └── &lt;p&gt;"Trong đầm gì đẹp bằng sen, lá xanh bông trắng lại chen nhị vàng."&lt;/p&gt;</pre>
+      </div>
+    </details>
+
+    <details class="bg-white p-5 rounded-2xl shadow-sm mb-4 border border-indigo-50 group">
+      <summary class="font-bold text-lg text-indigo-700 outline-none list-none [&::-webkit-details-marker]:hidden flex justify-between items-center cursor-pointer select-none">
+        Vận dụng 1 <span class="text-indigo-400 group-open:rotate-180 transition-transform">▼</span>
+      </summary>
+      <div class="mt-4 pt-4 border-t border-indigo-50 text-gray-700 font-sans text-sm leading-relaxed">
+        <p class="font-semibold text-indigo-900 mb-3 bg-indigo-50/80 p-3 rounded-lg border-l-4 border-indigo-500"><strong>Câu hỏi:</strong> Em hãy tìm trên mạng các trang web hỗ trợ soạn thảo HTML trực tuyến.</p>
+        <p>Một số trang web phổ biến cung cấp các công cụ soạn thảo HTML trực tuyến:</p>
+        <ul class="list-disc pl-5 space-y-1 mt-2">
+          <li>JSFiddle (<a href="https://jsfiddle.net/" target="_blank" rel="noopener noreferrer" class="text-indigo-600 underline">https://jsfiddle.net/</a>)</li>
+          <li>CodePen (<a href="https://codepen.io/" target="_blank" rel="noopener noreferrer" class="text-indigo-600 underline">https://codepen.io/</a>)</li>
+          <li>JS Bin (<a href="https://jsbin.com/" target="_blank" rel="noopener noreferrer" class="text-indigo-600 underline">https://jsbin.com/</a>)</li>
+          <li>Replit (<a href="https://replit.com/" target="_blank" rel="noopener noreferrer" class="text-indigo-600 underline">https://replit.com/</a>)</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="bg-white p-5 rounded-2xl shadow-sm mb-4 border border-indigo-50 group">
+      <summary class="font-bold text-lg text-indigo-700 outline-none list-none [&::-webkit-details-marker]:hidden flex justify-between items-center cursor-pointer select-none">
+        Vận dụng 2 <span class="text-indigo-400 group-open:rotate-180 transition-transform">▼</span>
+      </summary>
+      <div class="mt-4 pt-4 border-t border-indigo-50 text-gray-700 font-sans text-sm leading-relaxed">
+        <p class="font-semibold text-indigo-900 mb-3 bg-indigo-50/80 p-3 rounded-lg border-l-4 border-indigo-500"><strong>Câu hỏi:</strong> Sử dụng phần mềm soạn thảo HTML và soạn thảo trang web có nội dung như Hình 7.7. Lưu ý rằng thẻ <code>&lt;img&gt;</code> với tính năng thể hiện ảnh trên trang web có cú pháp: <code>&lt;img src="tên tệp ảnh"&gt;</code>, trong đó "tên tệp ảnh" chính là đường dẫn của tệp hình ảnh cần đưa lên trang.</p>
+        <pre class="bg-gray-50 p-3 rounded-lg text-xs font-mono overflow-x-auto">&lt;!DOCTYPE html&gt;
+&lt;html lang="vi"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Lịch sử phát triển HTML&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;&lt;strong&gt;Lịch sử phát triển HTML&lt;/strong&gt;&lt;/h1&gt;
+    &lt;p&gt;Các chuẩn HTML của trang web hiện nay được nhà vật lý Tim Berners-Lee đưa ra lần đầu tiên vào những năm 1990 của thế kỷ XX tại trung tâm vật lý hạt nhân CERN.&lt;/p&gt;
+    &lt;p&gt;Ý tưởng ban đầu của Berners-Lee là muốn thiết lập một chuẩn chung để thể hiện và chia sẻ các văn bản có thể trao đổi bên trong cơ quan CERN.&lt;/p&gt;
+    &lt;p&gt;Hình ảnh sau là sơ đồ thông tin mà Tim Berners-Lee đưa ra lần đầu tiên để minh họa cho ý tưởng của mình. Trong sơ đồ này lần đầu tiên xuất hiện cụm từ “hypertext” (siêu văn bản).&lt;/p&gt;
+    &lt;img src="đường_dẫn_đến_hình_ảnh" alt="Sơ đồ Hypertext của Tim Berners-Lee" style="max-width: 100%; height: auto;"&gt;
+    &lt;p&gt;Phiên bản đầu tiên của HTML được thiết lập vào cuối năm 1991 mang tên “các thẻ HTML” văn bản này do chính Tim Berners-Lee biên soạn.&lt;/p&gt;
+    &lt;p&gt;Từ đó các phiên bản tiếp theo của HTML lần lượt ra đời cùng với sự phát triển của công nghệ internet.&lt;/p&gt;
+    &lt;p&gt;Phiên bản hiện tại là HTML5, ra đời năm 2014.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+      </div>
+    </details>
+  </div>
+</div>
+
+<!-- ====== BÀI 8 ====== -->
+<div id="view-bai-8" class="view-screen pt-20 pb-16 px-4">
+  <div class="max-w-3xl mx-auto relative z-10">
+    <h2 class="text-3xl font-bold text-indigo-900 mb-6 border-b-2 border-indigo-100 pb-4">Nội dung Bài 8</h2>
+    
+    <details class="bg-white p-5 rounded-2xl shadow-sm mb-4 border border-indigo-50 group">
+      <summary class="font-bold text-lg text-indigo-700 outline-none list-none [&::-webkit-details-marker]:hidden flex justify-between items-center cursor-pointer select-none">
+        Luyện tập 1 <span class="text-indigo-400 group-open:rotate-180 transition-transform">▼</span>
+      </summary>
+      <div class="mt-4 pt-4 border-t border-indigo-50 text-gray-700 font-sans text-sm leading-relaxed">
+        <p class="font-semibold text-indigo-900 mb-3 bg-indigo-50/80 p-3 rounded-lg border-l-4 border-indigo-500"><strong>Câu hỏi:</strong> Hãy sửa lại phần tử sau để làm nổi bật ý chính của câu: <code>&lt;p&gt; thẻ strong vào thẻ em được sử dụng để nhấn mạnh vào nội dung trong phần tử. Thẻ B chỉ có tác dụng in đậm văn bản &lt;p&gt;</code></p>
+        <pre class="bg-gray-50 p-3 rounded-lg text-xs font-mono overflow-x-auto">&lt;p&gt;&lt;strong&gt;Thẻ strong&lt;/strong&gt; và &lt;em&gt;thẻ em&lt;/em&gt; được sử dụng để nhấn mạnh vào nội dung trong phần tử. Thẻ &lt;b&gt;b&lt;/b&gt; chỉ có tác dụng in đậm văn bản.&lt;/p&gt;</pre>
+      </div>
+    </details>
+
+    <details class="bg-white p-5 rounded-2xl shadow-sm mb-4 border border-indigo-50 group">
+      <summary class="font-bold text-lg text-indigo-700 outline-none list-none [&::-webkit-details-marker]:hidden flex justify-between items-center cursor-pointer select-none">
+        Luyện tập 2 <span class="text-indigo-400 group-open:rotate-180 transition-transform">▼</span>
+      </summary>
+      <div class="mt-4 pt-4 border-t border-indigo-50 text-gray-700 font-sans text-sm leading-relaxed">
+        <div class="font-semibold text-indigo-900 mb-3 bg-indigo-50/80 p-3 rounded-lg border-l-4 border-indigo-500">
+          <strong>Câu hỏi:</strong> Trình bày đoạn văn bản sau bằng mã HTML:
+          <pre class="font-mono text-xs font-normal mt-1 bg-white/60 p-2 rounded">INTERNET TỐC ĐỘ CAO
+Dịch vụ Internet tốc độ cao là dịch vụ internet cáp quang chất lượng cao, ổn định, giá cả hợp lí.
+Các tính năng nổi bật:
+Tốc độ siêu cao từ 150 MBps trở lên
+Lắp đặt nhanh chóng trong 24h
+Phù hợp với cá nhân/Hộ gia đình
+Tặng modem 2 băng tần 
+Miễn phí lắp đặt hỗ trợ 24/7 .</pre>
+        </div>
+        <pre class="bg-gray-50 p-3 rounded-lg text-xs font-mono overflow-x-auto">&lt;!DOCTYPE html&gt;
+&lt;html lang="vi"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;INTERNET TỐC ĐỘ CAO&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;INTERNET TỐC ĐỘ CAO&lt;/h1&gt;
+&lt;p&gt;&lt;em&gt;Dịch vụ Internet tốc độ cao là dịch vụ internet cáp quang chất lượng cao, ổn định, giá cả hợp lí.&lt;/em&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;strong&gt;Các tính năng nổi bật:&lt;/strong&gt;&lt;/h2&gt;
+&lt;ul&gt;
+    &lt;li&gt;Tốc độ siêu cao từ 150 MBps trở lên&lt;/li&gt;
+    &lt;li&gt;Lắp đặt nhanh chóng trong 24h&lt;/li&gt;
+    &lt;li&gt;Phù hợp với cá nhân/Hộ gia đình&lt;/li&gt;
+    &lt;li&gt;Tặng modem 2 băng tần&lt;/li&gt;
+    &lt;li&gt;Miễn phí lắp đặt hỗ trợ 24/7&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+      </div>
+    </details>
+
+    <details class="bg-white p-5 rounded-2xl shadow-sm mb-4 border border-indigo-50 group">
+      <summary class="font-bold text-lg text-indigo-700 outline-none list-none [&::-webkit-details-marker]:hidden flex justify-between items-center cursor-pointer select-none">
+        Vận dụng 1 <span class="text-indigo-400 group-open:rotate-180 transition-transform">▼</span>
+      </summary>
+      <div class="mt-4 pt-4 border-t border-indigo-50 text-gray-700 font-sans text-sm leading-relaxed">
+        <p class="font-semibold text-indigo-900 mb-3 bg-indigo-50/80 p-3 rounded-lg border-l-4 border-indigo-500"><strong>Câu hỏi:</strong> Hãy chỉ ra các bước cần thực hiện để sử dụng một màu cụ thể trong bức ảnh làm màu cho tiêu đề một bài thơ.</p>
+        <ol class="list-decimal pl-5 space-y-1.5">
+          <li><strong>Mở ảnh và lấy mã màu:</strong> Mở bức ảnh bằng phần mềm chỉnh sửa ảnh (Paint, Photoshop) hoặc công cụ hút màu (Color Picker) để xác định mã màu cụ thể (dạng HEX như <code>#e63946</code> hoặc RGB như <code>rgb(230, 57, 70)</code>).</li>
+          <li><strong>Tạo tiêu đề bài thơ trong HTML:</strong> Sử dụng thẻ tiêu đề như <code>&lt;h1&gt;</code> hoặc <code>&lt;h2&gt;</code> cho tên bài thơ.</li>
+          <li><strong>Áp dụng màu chữ bằng thuộc tính <code>style</code>:</strong> Gán thuộc tính CSS <code>color</code> với mã màu vừa lấy được vào thẻ tiêu đề. Ví dụ:
+            <pre class="bg-gray-50 p-2 rounded-lg text-xs font-mono mt-1 overflow-x-auto">&lt;h1 style="color: #e63946;"&gt;Tây Tiến&lt;/h1&gt;</pre>
+          </li>
+          <li><strong>Lưu và kiểm tra:</strong> Lưu tệp HTML và mở trên trình duyệt web để kiểm tra màu sắc hiển thị của tiêu đề.</li>
+        </ol>
+      </div>
+    </details>
+
+    <details class="bg-white p-5 rounded-2xl shadow-sm mb-4 border border-indigo-50 group">
+      <summary class="font-bold text-lg text-indigo-700 outline-none list-none [&::-webkit-details-marker]:hidden flex justify-between items-center cursor-pointer select-none">
+        Vận dụng 2 <span class="text-indigo-400 group-open:rotate-180 transition-transform">▼</span>
+      </summary>
+      <div class="mt-4 pt-4 border-t border-indigo-50 text-gray-700 font-sans text-sm leading-relaxed">
+        <p class="font-semibold text-indigo-900 mb-3 bg-indigo-50/80 p-3 rounded-lg border-l-4 border-indigo-500"><strong>Câu hỏi:</strong> Hãy đưa ra các định dạng một đoạn văn bản để được kết quả như sau: <a href="https://cdn.phototourl.com/member/2026-11-10-d12e6ac0-6389-4b3b-baba-8e289f369d2a.png" target="_blank" rel="noopener noreferrer" class="text-indigo-600 underline">Hình ảnh tham chiếu</a></p>
+        <p class="mb-2">Các định dạng được sử dụng trong đoạn văn bản gồm:</p>
+        <ul class="list-disc pl-5 space-y-1 mb-3">
+          <li><strong>Định dạng chữ đậm:</strong> dùng thẻ <code>&lt;strong&gt;</code> hoặc <code>&lt;b&gt;</code>.</li>
+          <li><strong>Định dạng chữ nghiêng / chữ thường:</strong> dùng thẻ <code>&lt;em&gt;</code> hoặc đoạn văn bản <code>&lt;p&gt;</code>.</li>
+          <li><strong>Định dạng cỡ chữ và màu sắc:</strong> dùng thuộc tính <code>style="font-size: ...; color: ...;"</code>.</li>
+        </ul>
+        <p class="font-semibold mb-1">Ví dụ mã HTML minh họa:</p>
+        <pre class="bg-gray-50 p-3 rounded-lg text-xs font-mono overflow-x-auto">&lt;p style="font-size: 18px;"&gt;
+  &lt;strong style="font-size: 22px; color: #1d4ed8;"&gt;Tiêu đề nổi bật&lt;/strong&gt;&lt;br&gt;
+  Đoạn văn bản nội dung thông thường với &lt;em&gt;từ khóa nhấn mạnh&lt;/em&gt;.
+&lt;/p&gt;</pre>
+      </div>
+    </details>
+  </div>
+</div>
+
+<!-- ====== BÀI 9 ====== -->
+<div id="view-bai-9" class="view-screen pt-20 pb-16 px-4">
+  <div class="max-w-3xl mx-auto relative z-10">
+    <h2 class="text-3xl font-bold text-indigo-900 mb-6 border-b-2 border-indigo-100 pb-4">Nội dung Bài 9</h2>
+    
+    <details class="bg-white p-5 rounded-2xl shadow-sm mb-4 border border-indigo-50 group">
+      <summary class="font-bold text-lg text-indigo-700 outline-none list-none [&::-webkit-details-marker]:hidden flex justify-between items-center cursor-pointer select-none">
+        Luyện tập <span class="text-indigo-400 group-open:rotate-180 transition-transform">▼</span>
+      </summary>
+      <div class="mt-4 pt-4 border-t border-indigo-50 text-gray-700 font-sans text-sm leading-relaxed">
+        <p class="font-semibold text-indigo-900 mb-3 bg-indigo-50/80 p-3 rounded-lg border-l-4 border-indigo-500"><strong>Câu hỏi:</strong> Sửa lại chương trình trong Hình 9.5a, sử dụng thuộc tính Style thay vì thuộc tính border để tạo viền cho bảng. Sử dụng màu xanh cho viền của ô hai dòng đầu bảng và sử dụng 3 màu đỏ, vàng, xanh cho ba chữ Toán, Vật lý và Hóa học.</p>
+        <pre class="bg-gray-50 p-3 rounded-lg text-xs font-mono overflow-x-auto">&lt;table style="border-collapse: collapse;"&gt;
+  &lt;tr&gt;
+    &lt;th rowspan="2" style="border: 2px solid blue;"&gt;Họ tên&lt;/th&gt;
+    &lt;th colspan="3" style="border: 2px solid blue;"&gt;Điểm thi&lt;/th&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;th style="border: 2px solid blue; color: red;"&gt;Toán&lt;/th&gt;
+    &lt;th style="border: 2px solid blue; color: goldenrod;"&gt;Vật lí&lt;/th&gt;
+    &lt;th style="border: 2px solid blue; color: green;"&gt;Hóa học&lt;/th&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;</pre>
+      </div>
+    </details>
+
+    <details class="bg-white p-5 rounded-2xl shadow-sm mb-4 border border-indigo-50 group">
+      <summary class="font-bold text-lg text-indigo-700 outline-none list-none [&::-webkit-details-marker]:hidden flex justify-between items-center cursor-pointer select-none">
+        Vận dụng <span class="text-indigo-400 group-open:rotate-180 transition-transform">▼</span>
+      </summary>
+      <div class="mt-4 pt-4 border-t border-indigo-50 text-gray-700 font-sans text-sm leading-relaxed">
+        <p class="font-semibold text-indigo-900 mb-3 bg-indigo-50/80 p-3 rounded-lg border-l-4 border-indigo-500"><strong>Câu hỏi:</strong> Cho trước một bảng dữ liệu cỡ nx4, mỗi hàng tương ứng với một bộ (họ tên, điểm Toán, điểm Vật lý, điểm Hóa học) viết chương trình Python để tạo ra tệp HTML thực hiện việc vẽ bảng tương tự như Hình 9.5 và bổ sung dữ liệu vào các hàng phía dưới.</p>
+        <pre class="bg-gray-50 p-3 rounded-lg text-xs font-mono overflow-x-auto">def generate_html_table(data):
+    html_content = '&lt;table style="border-collapse: collapse;"&gt;\n'
+    # Dòng tiêu đề 1 (gộp 2 hàng cho Họ tên, gộp 3 cột cho Điểm thi)
+    html_content += '  &lt;tr&gt;\n'
+    html_content += '    &lt;th rowspan="2" style="border: 2px solid blue;"&gt;Họ tên&lt;/th&gt;\n'
+    html_content += '    &lt;th colspan="3" style="border: 2px solid blue;"&gt;Điểm thi&lt;/th&gt;\n'
+    html_content += '  &lt;/tr&gt;\n'
+    # Dòng tiêu đề 2 (3 môn học)
+    html_content += '  &lt;tr&gt;\n'
+    html_content += '    &lt;th style="border: 2px solid blue; color: red;"&gt;Toán&lt;/th&gt;\n'
+    html_content += '    &lt;th style="border: 2px solid blue; color: goldenrod;"&gt;Vật lí&lt;/th&gt;\n'
+    html_content += '    &lt;th style="border: 2px solid blue; color: green;"&gt;Hóa học&lt;/th&gt;\n'
+    html_content += '  &lt;/tr&gt;\n'
+    # Thêm dữ liệu cỡ n x 4 vào các hàng phía dưới
+    for row in data:
+        html_content += '  &lt;tr&gt;\n'
+        for value in row:
+            html_content += f'    &lt;td style="border: 2px solid black;"&gt;{value}&lt;/td&gt;\n'
+        html_content += '  &lt;/tr&gt;\n'
+    html_content += '&lt;/table&gt;'
+    return html_content
+
+# Dữ liệu ban đầu
+initial_data = [
+    ["Nguyễn Văn A", "8.5", "7.0", "9.0"],
+    ["Trần Thị B", "7.0", "8.0", "8.5"]
+]
+
+# Dữ liệu mới cần bổ sung
+new_data = [
+    ["Lê Quang C", "6.5", "7.5", "8.0"],
+    ["Phạm Thị D", "9.0", "8.5", "7.5"]
+]
+
+# Kết hợp dữ liệu cũ và mới
+combined_data = initial_data + new_data
+
+# Tạo nội dung HTML cho bảng dữ liệu
+html_content = generate_html_table(combined_data)
+
+# Lưu nội dung HTML vào tệp
+with open("data_table.html", "w", encoding="utf-8") as file:
+    file.write(html_content)
+
+print("Tạo tệp HTML thành công!")</pre>
+      </div>
+    </details>
+  </div>
+</div>
+
+<!-- ====== BÀI 10 ====== -->
+<div id="view-bai-10" class="view-screen pt-20 pb-16 px-4">
+  <div class="max-w-3xl mx-auto relative z-10">
+    <h2 class="text-3xl font-bold text-indigo-900 mb-6 border-b-2 border-indigo-100 pb-4">Nội dung Bài 10</h2>
+    
+    <details class="bg-white p-5 rounded-2xl shadow-sm mb-4 border border-indigo-50 group">
+      <summary class="font-bold text-lg text-indigo-700 outline-none list-none [&::-webkit-details-marker]:hidden flex justify-between items-center cursor-pointer select-none">
+        Luyện tập 1 <span class="text-indigo-400 group-open:rotate-180 transition-transform">▼</span>
+      </summary>
+      <div class="mt-4 pt-4 border-t border-indigo-50 text-gray-700 font-sans text-sm leading-relaxed">
+        <p class="font-semibold text-indigo-900 mb-3 bg-indigo-50/80 p-3 rounded-lg border-l-4 border-indigo-500"><strong>Câu hỏi:</strong> Viết đoạn mã để tạo liên kết quay về trang chủ CLB.html trong trang thong_tin.html.</p>
+        <pre class="bg-gray-50 p-3 rounded-lg text-xs font-mono overflow-x-auto">&lt;!DOCTYPE html&gt;
+&lt;html lang="vi"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Thông tin&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;!-- Nội dung của trang thông tin --&gt;
+    &lt;h1&gt;Thông tin CLB&lt;/h1&gt;
+    &lt;p&gt;Đây là trang thông tin về CLB của chúng ta.&lt;/p&gt;
+    &lt;!-- Liên kết quay về trang chủ --&gt;
+    &lt;a href="CLB.html"&gt;Quay về trang chủ&lt;/a&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+      </div>
+    </details>
+
+    <details class="bg-white p-5 rounded-2xl shadow-sm mb-4 border border-indigo-50 group">
+      <summary class="font-bold text-lg text-indigo-700 outline-none list-none [&::-webkit-details-marker]:hidden flex justify-between items-center cursor-pointer select-none">
+        Luyện tập 2 <span class="text-indigo-400 group-open:rotate-180 transition-transform">▼</span>
+      </summary>
+      <div class="mt-4 pt-4 border-t border-indigo-50 text-gray-700 font-sans text-sm leading-relaxed">
+        <p class="font-semibold text-indigo-900 mb-3 bg-indigo-50/80 p-3 rounded-lg border-l-4 border-indigo-500"><strong>Câu hỏi:</strong> Viết một trang web giới thiệu bản thân, trong đó để ít nhất 3 liên kết tới trang web (có thể là Facebook) của ba bạn cùng lớp.</p>
+        <pre class="bg-gray-50 p-3 rounded-lg text-xs font-mono overflow-x-auto">&lt;!DOCTYPE html&gt;
+&lt;html lang="vi"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Giới thiệu bản thân&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Giới thiệu bản thân&lt;/h1&gt;
+    &lt;p&gt;Xin chào! Tôi là [Tên của bạn], đây là một trang web giới thiệu về bản thân tôi.&lt;/p&gt;
+    &lt;h2&gt;Bạn cùng lớp&lt;/h2&gt;
+    &lt;ul&gt;
+        &lt;li&gt;&lt;a href="https://www.facebook.com/friend1" target="_blank" rel="noopener noreferrer"&gt;Facebook của Bạn 1&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="https://www.facebook.com/friend2" target="_blank" rel="noopener noreferrer"&gt;Facebook của Bạn 2&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="https://www.facebook.com/friend3" target="_blank" rel="noopener noreferrer"&gt;Facebook của Bạn 3&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+    &lt;p&gt;Cảm ơn bạn đã ghé thăm!&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+      </div>
+    </details>
+
+    <details class="bg-white p-5 rounded-2xl shadow-sm mb-4 border border-indigo-50 group">
+      <summary class="font-bold text-lg text-indigo-700 outline-none list-none [&::-webkit-details-marker]:hidden flex justify-between items-center cursor-pointer select-none">
+        Vận dụng <span class="text-indigo-400 group-open:rotate-180 transition-transform">▼</span>
+      </summary>
+      <div class="mt-4 pt-4 border-t border-indigo-50 text-gray-700 font-sans text-sm leading-relaxed">
+        <p class="font-semibold text-indigo-900 mb-3 bg-indigo-50/80 p-3 rounded-lg border-l-4 border-indigo-500"><strong>Câu hỏi:</strong> Viết thêm các đoạn giới thiệu (địa điểm số, thành viên, thành tích, phí hội viên, điện thoại liên hệ) cho từng câu lạc bộ ở dưới bảng Lịch hoạt động công tác CLB thể thao rồi đặt liên kết từ tên câu lạc bộ trong bảng đến đoạn giới thiệu tương ứng.</p>
+        <pre class="bg-gray-50 p-3 rounded-lg text-xs font-mono overflow-x-auto">&lt;!DOCTYPE html&gt;
+&lt;html lang="vi"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Lịch hoạt động công tác CLB thể thao&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Lịch hoạt động công tác CLB thể thao&lt;/h1&gt;
+    &lt;table&gt;
+        &lt;tr&gt;
+            &lt;th&gt;Tên câu lạc bộ&lt;/th&gt;
+            &lt;th&gt;Lịch hoạt động&lt;/th&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;td&gt;&lt;a href="#club1"&gt;Câu lạc bộ A&lt;/a&gt;&lt;/td&gt;
+            &lt;td&gt;Thứ Hai, Thứ Tư, Thứ Sáu - 18:00 đến 20:00&lt;/td&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;td&gt;&lt;a href="#club2"&gt;Câu lạc bộ B&lt;/a&gt;&lt;/td&gt;
+            &lt;td&gt;Thứ Ba, Thứ Năm - 16:00 đến 18:00&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/table&gt;
+    &lt;h2 id="club1"&gt;Câu lạc bộ A&lt;/h2&gt;
+    &lt;p&gt;Địa điểm: Sân Bóng XYZ&lt;/p&gt;
+    &lt;p&gt;Thành viên: 50&lt;/p&gt;
+    &lt;p&gt;Thành tích: Đạt giải nhất giải đấu Thể thao X năm 20XX&lt;/p&gt;
+    &lt;p&gt;Phí hội viên: 100.000 đồng/tháng&lt;/p&gt;
+    &lt;p&gt;Điện thoại liên hệ: 0123 456 789&lt;/p&gt;
+    &lt;h2 id="club2"&gt;Câu lạc bộ B&lt;/h2&gt;
+    &lt;p&gt;Địa điểm: Bể Bơi ABC&lt;/p&gt;
+    &lt;p&gt;Thành viên: 30&lt;/p&gt;
+    &lt;p&gt;Thành tích: Huy chương vàng môn bơi lội tại Hội thao Y năm 20XX&lt;/p&gt;
+    &lt;p&gt;Phí hội viên: 150.000 đồng/tháng&lt;/p&gt;
+    &lt;p&gt;Điện thoại liên hệ: 0987 654 321&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+      </div>
+    </details>
+  </div>
+</div>
+
+<!-- ====== BÀI 11 ====== -->
+<div id="view-bai-11" class="view-screen pt-20 pb-16 px-4">
+  <div class="max-w-3xl mx-auto relative z-10">
+    <h2 class="text-3xl font-bold text-indigo-900 mb-6 border-b-2 border-indigo-100 pb-4">Nội dung Bài 11</h2>
+    
+    <details class="bg-white p-5 rounded-2xl shadow-sm mb-4 border border-indigo-50 group">
+      <summary class="font-bold text-lg text-indigo-700 outline-none list-none [&::-webkit-details-marker]:hidden flex justify-between items-center cursor-pointer select-none">
+        Luyện tập 1 <span class="text-indigo-400 group-open:rotate-180 transition-transform">▼</span>
+      </summary>
+      <div class="mt-4 pt-4 border-t border-indigo-50 text-gray-700 font-sans text-sm leading-relaxed">
+        <p class="font-semibold text-indigo-900 mb-3 bg-indigo-50/80 p-3 rounded-lg border-l-4 border-indigo-500"><strong>Câu hỏi:</strong> Cho ảnh có kích thước gốc là 720x450 pixel chèn ảnh vào trang web bằng câu lệnh: <code>&lt;img src="images/1.png" alt="chiếc lá" width="600"&gt;</code>. Hỏi ảnh trong trang web có kích thước bao nhiêu?</p>
+        <p>Kích thước của ảnh trong trang web sau khi chèn được xác định bởi thuộc tính <code>width="600"</code> (nghĩa là chiều rộng là <strong>600 pixels</strong>).</p>
+        <p class="mt-2">Do không chỉ định thuộc tính <code>height</code>, trình duyệt sẽ tự động tính chiều cao theo đúng tỉ lệ khung hình gốc của ảnh:</p>
+        <p class="mt-2">Chiều cao = <code>(450 / 720) × 600 = 375 pixels</code>.</p>
+        <p class="mt-2">Vậy kích thước ảnh hiển thị trên trang web là: <strong>600 × 375 pixels</strong>.</p>
+      </div>
+    </details>
+
+    <details class="bg-white p-5 rounded-2xl shadow-sm mb-4 border border-indigo-50 group">
+      <summary class="font-bold text-lg text-indigo-700 outline-none list-none [&::-webkit-details-marker]:hidden flex justify-between items-center cursor-pointer select-none">
+        Luyện tập 2 <span class="text-indigo-400 group-open:rotate-180 transition-transform">▼</span>
+      </summary>
+      <div class="mt-4 pt-4 border-t border-indigo-50 text-gray-700 font-sans text-sm leading-relaxed">
+        <p class="font-semibold text-indigo-900 mb-3 bg-indigo-50/80 p-3 rounded-lg border-l-4 border-indigo-500"><strong>Câu hỏi:</strong> Chèn thêm một số ảnh của mình vào trang web giới thiệu bản thân (em đã tạo ở phần luyện tập, Bài 10).</p>
+        <pre class="bg-gray-50 p-3 rounded-lg text-xs font-mono overflow-x-auto">&lt;!DOCTYPE html&gt;
+&lt;html lang="vi"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Giới thiệu bản thân&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Giới thiệu bản thân&lt;/h1&gt;
+    &lt;p&gt;Xin chào! Tôi là [Tên của bạn], đây là một trang web giới thiệu về bản thân tôi.&lt;/p&gt;
+    &lt;h2&gt;Ảnh của tôi&lt;/h2&gt;
+    &lt;img src="path_to_your_image/image1.jpg" alt="Ảnh của bạn 1"&gt;
+    &lt;img src="path_to_your_image/image2.jpg" alt="Ảnh của bạn 2"&gt;
+    &lt;img src="path_to_your_image/image3.jpg" alt="Ảnh của bạn 3"&gt;
+    &lt;h2&gt;Bạn cùng lớp&lt;/h2&gt;
+    &lt;ul&gt;
+        &lt;li&gt;&lt;a href="https://www.facebook.com/friend1" target="_blank" rel="noopener noreferrer"&gt;Facebook của Bạn 1&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="https://www.facebook.com/friend2" target="_blank" rel="noopener noreferrer"&gt;Facebook của Bạn 2&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="https://www.facebook.com/friend3" target="_blank" rel="noopener noreferrer"&gt;Facebook của Bạn 3&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+    &lt;p&gt;Cảm ơn bạn đã ghé thăm!&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+      </div>
+    </details>
+
+    <details class="bg-white p-5 rounded-2xl shadow-sm mb-4 border border-indigo-50 group">
+      <summary class="font-bold text-lg text-indigo-700 outline-none list-none [&::-webkit-details-marker]:hidden flex justify-between items-center cursor-pointer select-none">
+        Vận dụng <span class="text-indigo-400 group-open:rotate-180 transition-transform">▼</span>
+      </summary>
+      <div class="mt-4 pt-4 border-t border-indigo-50 text-gray-700 font-sans text-sm leading-relaxed space-y-3">
+        <p class="font-semibold text-indigo-900 mb-3 bg-indigo-50/80 p-3 rounded-lg border-l-4 border-indigo-500"><strong>Câu hỏi:</strong> Tạo một khung nội tuyến và liên kết đến bài hát em yêu thích (ví dụ trên YouTube) vào trang web giới thiệu bản thân.</p>
+        <div id="bai11-youtube-box" class="aspect-video w-full rounded-xl overflow-hidden shadow-sm border border-indigo-100 bg-black relative" style="aspect-ratio: 16 / 9;">
+          <iframe class="w-full h-full border-0" src="https://www.youtube.com/embed/8dywenCWPI0?rel=0" title="Video YouTube - Bài 11 Vận dụng" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+        <p class="text-xs text-gray-600">
+          🔗 Liên kết YouTube: <a href="https://youtu.be/8dywenCWPI0?si=cYHebt7MZw-AsTSr" target="_blank" rel="noopener noreferrer" class="text-indigo-600 font-semibold underline hover:text-indigo-800 break-all">https://youtu.be/8dywenCWPI0?si=cYHebt7MZw-AsTSr</a>
+        </p>
+      </div>
+    </details>
+  </div>
+</div>
+
+<!-- ==========================================================================
+     MEMBER 1: TRÂM ANH 
+     ========================================================================== -->
+<div id="view-tram-anh" class="view-screen pt-20 pb-16 px-4">
+  <div class="arcade-cabinet">
+    <div class="scanline"></div>
+    <div class="relative z-10">
+      <div class="flex flex-wrap justify-between items-center gap-2 border-b-2 border-pink-500 pb-4 mb-6">
+        <div class="text-xs text-pink-500 animate-pulse">● INSERT COIN TO PLAY</div>
+        <div class="text-base sm:text-xl text-yellow-400 font-bold">SCORE: 999999</div>
+        <div class="text-xs text-cyan-400">FPS: 60</div>
+      </div>
+      <canvas id="cyberCanvas" class="cyber-canvas mb-6"></canvas>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="text-center bg-black/60 border border-cyan-500 p-4 rounded-xl">
+          <img class="block w-32 h-32 mx-auto rounded-xl border-2 border-pink-500 shadow-[0_0_15px_#ff007f] object-cover mb-4" src="https://cdn.phototourl.com/member/2026-10-27-902c7cee-7669-4665-92bf-10919dbb9efd.jpg" alt="Trâm Anh" onerror="handleAvatarError(this, 'TA', '#ff007f')">
+          <h2 class="text-lg text-white font-bold mb-2" style="font-size: 1.125rem;">TRÂM ANH</h2>
+          <span class="bg-pink-600 text-white text-[10px] px-2 py-1 rounded uppercase">ROLE: THÀNH VIÊN</span>
+        </div>
+        <div class="md:col-span-2 text-xs leading-relaxed space-y-3 bg-black/80 border border-yellow-500 p-5 rounded-xl font-sans">
+          <div class="text-yellow-400 font-bold border-b border-yellow-700 pb-2">✦ CHARACTER OVERVIEW [LV.99 MAX]</div>
+          <div class="flex justify-between gap-4"><span class="text-cyan-400 font-bold shrink-0">Họ và tên:</span> <span class="text-white text-right">Đặng Nhựt Trâm Anh</span></div>
+          <div class="flex justify-between gap-4"><span class="text-cyan-400 font-bold shrink-0">Ngày sinh:</span> <span class="text-white text-right">07/09/2009</span></div>
+          <div class="flex justify-between gap-4"><span class="text-cyan-400 font-bold shrink-0">Class / Nghề:</span> <span class="text-pink-400 font-bold text-right">Răng Hàm Mặt</span></div>
+          <div class="flex justify-between gap-4"><span class="text-cyan-400 font-bold shrink-0">Tính cách (Buff):</span> <span class="text-white text-right">Hướng nội (+50 Focus) - Cầu toàn (+100 Precision)</span></div>
+          <div class="flex justify-between gap-4"><span class="text-cyan-400 font-bold shrink-0">Mục tiêu Quest:</span> <span class="text-yellow-300 font-bold text-right">Kiếm nhiều tiền 💰</span></div>
+          <div class="flex justify-between gap-4"><span class="text-cyan-400 font-bold shrink-0">Sở thích:</span> <span class="text-white text-right">Chơi game 🎮 - Âm nhạc 🎧</span></div>
+        </div>
+      </div>
+      <div class="mt-8 pt-6 border-t-2 border-cyan-500 flex flex-wrap justify-between items-center gap-4">
+        <div class="flex gap-3">
+          <button type="button" class="arcade-btn bg-red-600 text-white" onclick="triggerCyberSound(261.63)">A</button>
+          <button type="button" class="arcade-btn bg-blue-600 text-white" onclick="triggerCyberSound(329.63)">B</button>
+          <button type="button" class="arcade-btn bg-yellow-500 text-black" onclick="triggerCyberSound(392.00)">X</button>
+          <button type="button" class="arcade-btn bg-green-600 text-white" onclick="triggerCyberSound(523.25)">Y</button>
+        </div>
+        <div class="text-[10px] text-pink-400 animate-pulse">PRESS BUTTONS FOR RETRO AUDIO SYNTH 🔊</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==========================================================================
+     MEMBER 2: HỒNG GIANG
+     ========================================================================== -->
+<div id="view-hong-giang" class="view-screen pt-20 pb-16 px-4">
+  <div class="projector-beam"></div>
+  <div class="max-w-4xl mx-auto relative z-10">
+    <div class="text-center mb-6">
+      <span class="text-xs tracking-[0.3em] text-yellow-500 uppercase border-b border-yellow-600 pb-1">CINEMA PREMIERE SHOWCASE</span>
+      <h2 class="text-4xl md:text-5xl font-extrabold text-amber-200 mt-3" style="font-size: 2.25rem; font-weight: 800;">LÊ VÕ HỒNG GIANG</h2>
+      <p class="text-xs text-amber-500 uppercase tracking-widest mt-1">THÀNH VIÊN • DIRECTOR'S CUT</p>
+    </div>
+    <div class="film-canvas-wrap p-6 md:p-8">
+      <canvas id="filmCanvas" class="w-full h-40 bg-zinc-950 rounded-lg mb-6 block"></canvas>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
+        <div class="relative group">
+          <div class="w-44 h-56 mx-auto rounded-lg overflow-hidden border-2 border-amber-500 shadow-2xl relative">
+            <img class="w-full h-full object-cover" src="https://cdn.phototourl.com/member/2026-10-27-4debf0bf-0907-4c33-a069-8fbad011e54f.jpg" alt="Hồng Giang" onerror="handleAvatarError(this, 'HG', '#d97706')">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+          </div>
+        </div>
+        <div class="md:col-span-2 space-y-4 font-sans text-sm bg-stone-900/90 border border-amber-900/60 p-6 rounded-xl text-amber-100">
+          <div class="text-xs font-serif text-amber-400 tracking-widest uppercase border-b border-amber-800 pb-2 flex justify-between gap-2">
+            <span>GOLDEN TICKET #200924</span>
+            <span>RẠP FILM LỚP 12S</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div><span class="text-amber-500 text-xs uppercase block font-bold">Họ và tên</span><span class="text-base font-semibold">Lê Võ Hồng Giang</span></div>
+            <div><span class="text-amber-500 text-xs uppercase block font-bold">Ngày sinh</span><span class="text-base font-semibold">24/12/2009</span></div>
+            <div><span class="text-amber-500 text-xs uppercase block font-bold">Định hướng nghề nghiệp</span><span class="text-base font-semibold text-amber-300">Công nghệ sinh học</span></div>
+            <div><span class="text-amber-500 text-xs uppercase block font-bold">Tính cách</span><span class="text-base font-semibold">Năng động - Sâu sắc</span></div>
+            <div><span class="text-amber-500 text-xs uppercase block font-bold">Mục tiêu phát triển</span><span class="text-base font-semibold text-yellow-400">Phát triển bản thân</span></div>
+            <div><span class="text-amber-500 text-xs uppercase block font-bold">Sở thích điện ảnh</span><span class="text-base font-semibold">Xem phim 🍿🎬</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==========================================================================
+     MEMBER 3: KHÁNH NGỌC 
+     ========================================================================== -->
+<div id="view-khanh-ngoc" class="view-screen pt-20 pb-16 px-4">
+  <div class="flash-overlay" id="flashOverlay"></div>
+  <div class="max-w-2xl mx-auto text-center relative z-10">
+    <h2 class="text-5xl font-bold text-gray-800 mb-2" style="font-size: 3rem; font-weight: bold;">Phan Hoàng Khánh Ngọc</h2>
+    <p class="text-xl text-rose-500 font-bold mb-6">Thành viên • Vintage Photo Studio</p>
+    <div class="bg-white border-2 border-pink-300 p-6 rounded-3xl shadow-xl inline-block mb-8">
+      <button type="button" onclick="snapPolaroid(true)" class="bg-gradient-to-r from-rose-400 to-pink-500 text-white font-sans text-sm font-bold px-8 py-3 rounded-full hover:scale-105 active:scale-95 transition shadow-lg flex items-center gap-2 mx-auto cursor-pointer border-none">
+        📸 <span>Bấm Chụp Polaroid Flash!</span>
+      </button>
+    </div>
+    <div id="polaroidContainer">
+      <div id="polaroidCard" class="polaroid-eject inline-block bg-white p-5 pb-8 shadow-2xl rounded-sm border border-gray-200 max-w-sm">
+        <img class="w-72 h-72 object-cover rounded shadow-inner mb-4" src="https://cdn.phototourl.com/member/2026-11-10-c1a6d8b1-3d73-41ea-b5c8-b380c714c705.jpg" alt="Khánh Ngọc" onerror="handleAvatarError(this, 'KN', '#ec4899')">
+        <div class="text-3xl font-bold text-gray-800" style="font-size: 1.875rem;">Khánh Ngọc ✨</div>
+        <p class="text-sm text-gray-500 font-sans mt-1">Captured on 27/10/2009</p>
+        <div class="mt-6 text-left font-sans text-xs text-gray-700 space-y-2 bg-pink-50/80 p-4 rounded-lg border border-pink-200">
+          <div><strong class="text-rose-600">Họ và tên:</strong> Phan Hoàng Khánh Ngọc</div>
+          <div><strong class="text-rose-600">Ngày sinh:</strong> 27/10/2009</div>
+          <div><strong class="text-rose-600">Nghề nghiệp mơ ước:</strong> Y tế sức khoẻ 🩺</div>
+          <div><strong class="text-rose-600">Tính cách:</strong> Vui tính - Tình cảm</div>
+          <div><strong class="text-rose-600">Mục tiêu:</strong> Hoàn thiện bản thân</div>
+          <div><strong class="text-rose-600">Sở thích:</strong> Âm nhạc 🎵 - Chụp hình 📸</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==========================================================================
+     MEMBER 4: BẢO LINH
+     ========================================================================== -->
+<div id="view-bao-linh" class="view-screen pt-20 pb-16 px-4">
+  <canvas id="artCanvas"></canvas>
+  <div class="max-w-2xl mx-auto text-center relative z-10 pointer-events-none">
+    <div class="bg-slate-900/80 backdrop-blur-xl border border-indigo-500/40 p-8 rounded-3xl shadow-2xl pointer-events-auto">
+      <div class="w-32 h-32 mx-auto rounded-full overflow-hidden border-4 border-indigo-400 shadow-2xl mb-4">
+        <img class="w-full h-full object-cover" src="https://cdn.phototourl.com/member/2026-10-27-7422e723-5a0d-41f2-9ffe-2bfdc0b277fc.jpg" alt="Bảo Linh" onerror="handleAvatarError(this, 'BL', '#6366f1')">
+      </div>
+      <h2 class="text-4xl font-bold text-indigo-200 mb-1" style="font-size: 2.25rem;">ĐẶNG BẢO LINH</h2>
+      <span class="inline-block bg-indigo-500/20 text-indigo-300 border border-indigo-400/40 px-4 py-1 rounded-full text-xs font-bold uppercase mb-6 tracking-widest">
+        THÀNH VIÊN
+      </span>
+      <div class="text-left font-sans text-sm space-y-3 bg-indigo-950/60 p-6 rounded-2xl border border-indigo-800/60 text-slate-200">
+        <div class="flex justify-between gap-4 border-b border-indigo-800/40 pb-2"><span class="text-indigo-400 font-bold shrink-0">🎨 Họ và tên:</span><span class="text-right">Đặng Bảo Linh</span></div>
+        <div class="flex justify-between gap-4 border-b border-indigo-800/40 pb-2"><span class="text-indigo-400 font-bold shrink-0">☁️ Ngày sinh:</span><span class="text-right">03/08/2009</span></div>
+        <div class="flex justify-between gap-4 border-b border-indigo-800/40 pb-2"><span class="text-indigo-400 font-bold shrink-0">🩺 Định hướng nghề nghiệp:</span><span class="text-indigo-300 font-semibold text-right">Điều dưỡng</span></div>
+        <div class="flex justify-between gap-4 border-b border-indigo-800/40 pb-2"><span class="text-indigo-400 font-bold shrink-0">✨ Tính cách:</span><span class="text-right">Sáng tạo - Tự tin</span></div>
+        <div class="flex justify-between gap-4 border-b border-indigo-800/40 pb-2"><span class="text-indigo-400 font-bold shrink-0">🎯 Mục tiêu:</span><span class="text-right">Hoàn thiện bản thân - Tích luỹ kinh nghiệm</span></div>
+        <div class="flex justify-between gap-4"><span class="text-indigo-400 font-bold shrink-0">🌙 Sở thích:</span><span class="text-yellow-300 font-semibold text-right">Vẽ tranh - Ngủ - Lướt TikTok</span></div>
+      </div>
+      <div class="mt-6 flex flex-wrap items-center justify-center gap-3 text-xs text-indigo-300 font-sans italic">
+        <span>🖌️ *Tip: Rê chuột / Vuốt ngón tay trực tiếp trên nền tối xung quanh để vẽ dải màu nghệ thuật!*</span>
+        <button type="button" onclick="clearArtCanvas()" class="not-italic bg-indigo-600/80 hover:bg-indigo-500 text-white font-semibold px-3 py-1.5 rounded-full text-xs cursor-pointer transition">Xóa nét vẽ</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==========================================================================
+     MEMBER 5: PHÚC KHANG
+     ========================================================================== -->
+<div id="view-phuc-khang" class="view-screen pt-20 pb-16 px-4">
+  <canvas id="bioCanvas"></canvas>
+  <div class="max-w-2xl mx-auto relative z-10">
+    <div class="bg-emerald-950/85 backdrop-blur-xl border-2 border-emerald-500/50 p-8 rounded-3xl shadow-[0_0_50px_rgba(16,185,129,0.2)]">
+      <div class="flex items-center justify-between gap-4 border-b border-emerald-800/80 pb-4 mb-6">
+        <div>
+          <span class="bg-emerald-500 text-black text-xs font-bold px-3 py-1 rounded-full uppercase">👑 TRƯỞNG NHÓM</span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-white mt-2">NGUYỄN TỐNG PHÚC KHANG</h2>
+        </div>
+        <img class="w-20 h-20 sm:w-24 sm:h-24 shrink-0 rounded-2xl object-cover border-2 border-emerald-400 shadow-xl" src="https://cdn.phototourl.com/member/2026-10-27-ca7e1593-30fe-403a-8821-c168596a6f12.jpg" alt="Phúc Khang" onerror="handleAvatarError(this, 'PK', '#10b981')">
+      </div>
+      <div class="bg-black/60 border border-emerald-800 p-6 rounded-2xl mb-6">
+        <div class="text-xs text-emerald-400 font-bold uppercase mb-3">🎸 ACOUSTIC GUITAR SOUNDBOARD (GẢY DÂY ĐÀN)</div>
+        <div class="space-y-3">
+          <div role="button" tabindex="0" aria-label="Dây đàn Sol (196Hz)" class="h-2 bg-gradient-to-r from-emerald-600 via-emerald-400 to-emerald-600 rounded cursor-pointer hover:scale-y-150 transition" onclick="pluckGuitarString(196, this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();pluckGuitarString(196, this)}"></div>
+          <div role="button" tabindex="0" aria-label="Dây đàn Si (246.94Hz)" class="h-2 bg-gradient-to-r from-emerald-600 via-emerald-400 to-emerald-600 rounded cursor-pointer hover:scale-y-150 transition" onclick="pluckGuitarString(246.94, this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();pluckGuitarString(246.94, this)}"></div>
+          <div role="button" tabindex="0" aria-label="Dây đàn Mi cao (329.63Hz)" class="h-2 bg-gradient-to-r from-emerald-600 via-emerald-400 to-emerald-600 rounded cursor-pointer hover:scale-y-150 transition" onclick="pluckGuitarString(329.63, this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();pluckGuitarString(329.63, this)}"></div>
+        </div>
+      </div>
+      <div class="space-y-3 font-sans text-sm bg-emerald-900/30 p-6 rounded-2xl border border-emerald-700/40 text-emerald-100">
+        <div class="flex justify-between gap-4 border-b border-emerald-800/60 pb-2"><span class="text-emerald-400 font-bold shrink-0">🌱 Họ và tên:</span><span class="text-right">Nguyễn Tống Phúc Khang</span></div>
+        <div class="flex justify-between gap-4 border-b border-emerald-800/60 pb-2"><span class="text-emerald-400 font-bold shrink-0">🎂 Ngày sinh:</span><span class="text-right">25/12/2009</span></div>
+        <div class="flex justify-between gap-4 border-b border-emerald-800/60 pb-2"><span class="text-emerald-400 font-bold shrink-0">🔬 Định hướng nghề nghiệp:</span><span class="text-emerald-300 font-semibold text-right">Sinh học</span></div>
+        <div class="flex justify-between gap-4 border-b border-emerald-800/60 pb-2"><span class="text-emerald-400 font-bold shrink-0">🔥 Tính cách:</span><span class="text-right">Hoạt bát - Nhiệt tình</span></div>
+        <div class="flex justify-between gap-4 border-b border-emerald-800/60 pb-2"><span class="text-emerald-400 font-bold shrink-0">📈 Mục tiêu:</span><span class="text-right">Cải thiện bản thân</span></div>
+        <div class="flex justify-between gap-4"><span class="text-emerald-400 font-bold shrink-0">🎵 Sở thích:</span><span class="text-emerald-200 text-right">Âm nhạc (Guitar 🎸) - Môn Sinh 🧬</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+// Fallback hiển thị avatar chữ viết tắt khi ảnh gốc bị lỗi/hết hạn
+function handleAvatarError(imgEl, initials, bgColor) {
+  if (imgEl.dataset.fallbackApplied) return;
+  imgEl.dataset.fallbackApplied = 'true';
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+    <rect width="200" height="200" fill="${bgColor}"/>
+    <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-weight="800" font-size="72">${initials}</text>
+  </svg>`;
+  imgEl.src = 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+}
+
+// Tìm kiếm bài tập toàn văn (tên bài + nội dung bài giải), không phân biệt dấu tiếng Việt
+const searchInput = document.getElementById('searchInput');
+const assignmentCards = [...document.querySelectorAll('.assignment')];
+const emptyState = document.getElementById('emptyState');
+const normalizeText = value => value
+  .normalize('NFD')
+  .replace(/[\u0300-\u036f]/g, '')
+  .replace(/đ/g, 'd')
+  .replace(/Đ/g, 'D')
+  .toLocaleLowerCase('vi')
+  .trim();
+
+const indexedAssignments = assignmentCards.map(card => {
+  const title = card.dataset.title || '';
+  const h3Text = card.querySelector('h3') ? card.querySelector('h3').textContent : '';
+  const pText = card.querySelector('p') ? card.querySelector('p').textContent : '';
+  const viewId = card.dataset.view || '';
+  const viewEl = viewId ? document.getElementById(viewId) : null;
+  const bodyText = viewEl ? viewEl.textContent : '';
+  return {
+    card,
+    cardText: normalizeText(`${title} ${h3Text} ${pText}`),
+    bodyText: normalizeText(bodyText)
+  };
+});
+
+function filterAssignments() {
+  const query = normalizeText(searchInput.value);
+  let visibleCount = 0;
+  indexedAssignments.forEach(({ card, cardText, bodyText }) => {
+    const matchesCard = cardText.includes(query);
+    const matchesBody = query.length > 0 && bodyText.includes(query);
+    const matches = !query || matchesCard || matchesBody;
+    card.hidden = !matches;
+    card.classList.toggle('content-matched', Boolean(query && !matchesCard && matchesBody));
+    if (matches) visibleCount++;
+  });
+  emptyState.style.display = visibleCount ? 'none' : 'block';
+}
+
+if (searchInput) {
+  searchInput.addEventListener('input', filterAssignments);
+  searchInput.addEventListener('search', filterAssignments);
+  filterAssignments();
+}
+
+let activeCanvasAnimation = null;
+let currentActiveView = 'home';
+let lastHandledRouteKey = null;
+let lastHomeScrollY = 0;
+
+function safePushState(state, url) {
+  try {
+    history.pushState(state, '', url);
+  } catch (e) {}
+}
+
+function stopCanvasAnimation() {
+  if (activeCanvasAnimation) {
+    cancelAnimationFrame(activeCanvasAnimation);
+    activeCanvasAnimation = null;
+  }
+}
+
+function showMemberView(viewId, updateHash = true) {
+  if (currentActiveView === 'home') {
+    lastHomeScrollY = window.scrollY;
+  }
+  stopCanvasAnimation();
+  currentActiveView = viewId;
+  lastHandledRouteKey = viewId;
+  
+  document.body.classList.add('is-member-view');
+
+  const views = document.querySelectorAll('.view-screen');
+  views.forEach(v => v.classList.remove('active'));
+  const targetView = document.getElementById(viewId);
+  if (targetView) {
+    targetView.classList.add('active');
+    window.scrollTo(0, 0);
+    
+    if (updateHash) {
+      safePushState({ view: viewId }, '#' + viewId);
+    }
+
+    requestAnimationFrame(() => {
+      if (viewId === 'view-tram-anh') initCyberCanvas();
+      if (viewId === 'view-hong-giang') initFilmCanvas();
+      if (viewId === 'view-khanh-ngoc') snapPolaroid(false);
+      if (viewId === 'view-bao-linh') initArtCanvas();
+      if (viewId === 'view-phuc-khang') initBioCanvas();
+    });
+  }
+}
+
+function showHomeView(updateHash = true, restoreScroll = true) {
+  stopCanvasAnimation();
+  currentActiveView = 'home';
+  lastHandledRouteKey = 'home';
+
+  document.body.classList.remove('is-member-view');
+
+  const views = document.querySelectorAll('.view-screen');
+  views.forEach(v => v.classList.remove('active'));
+  const homeView = document.getElementById('view-home');
+  if (homeView) homeView.classList.add('active');
+  
+  if (restoreScroll) {
+    requestAnimationFrame(() => {
+      window.scrollTo({ top: lastHomeScrollY, behavior: 'auto' });
+    });
+  }
+  
+  if (updateHash) {
+    const cleanUrl = window.location.protocol === 'about:' ? '#' : (window.location.pathname + window.location.search);
+    safePushState({ view: 'home' }, cleanUrl);
+  }
+}
+
+// Cuộn mượt đến các section (#baitap, #thanhvien, #top)
+document.querySelectorAll('[data-scroll-target]').forEach(link => {
+  link.addEventListener('click', function(e) {
+    const targetId = this.getAttribute('data-scroll-target');
+    const targetEl = document.getElementById(targetId);
+    if (!targetEl) return;
+
+    e.preventDefault();
+    if (currentActiveView !== 'home') {
+      showHomeView(false, false);
+    }
+    lastHandledRouteKey = 'section:' + targetId;
+    safePushState({ section: targetId }, '#' + targetId);
+
+    requestAnimationFrame(() => {
+      if (targetId === 'top') {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } else {
+        targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+});
+
+// Phím Esc để quay lại trang chủ khi đang mở bài tập / trang cá nhân
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && currentActiveView !== 'home') {
+    showHomeView();
+  }
+});
+
+function handleRoute(force = false) {
+  const hash = window.location.hash.replace('#', '');
+  const routeKey = hash ? (hash.startsWith('view-') ? hash : 'section:' + hash) : 'home';
+  if (!force && routeKey === lastHandledRouteKey) return;
+  lastHandledRouteKey = routeKey;
+
+  if (hash && document.getElementById(hash) && hash.startsWith('view-')) {
+    showMemberView(hash, false);
+  } else {
+    const hasSection = hash && document.getElementById(hash);
+    showHomeView(false, !hasSection);
+    if (hasSection) {
+      const el = document.getElementById(hash);
+      if (el) {
+        requestAnimationFrame(() => {
+          if (hash === 'top') {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          } else {
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        });
+      }
+    }
+  }
+}
+
+window.addEventListener('popstate', () => handleRoute(false));
+window.addEventListener('hashchange', () => handleRoute(false));
+window.addEventListener('load', () => handleRoute(true));
+
+// Web Audio API helper (tương thích Safari/iOS)
+let audioCtx;
+function playTone(type, freq, startGain, duration) {
+  try {
+    if (!audioCtx) {
+      audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    }
+    const startOsc = () => {
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = type;
+      osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+      gain.gain.setValueAtTime(startGain, audioCtx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + duration);
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start();
+      osc.stop(audioCtx.currentTime + duration);
+    };
+    if (audioCtx.state === 'suspended') {
+      audioCtx.resume().then(startOsc).catch(() => {});
+    } else {
+      startOsc();
+    }
+  } catch (e) {}
+}
+
+// Helper kích thước Canvas chuẩn độ phân giải màn hình (HiDPI)
+function setupHiDPICanvas(cvs, cssW, cssH) {
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  cvs.width = Math.round(cssW * dpr);
+  cvs.height = Math.round(cssH * dpr);
+  const ctx = cvs.getContext('2d');
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  return { ctx, width: cssW, height: cssH };
+}
+
+// Trâm Anh: Audio Visualizer & Sound Synth
+function triggerCyberSound(freq) {
+  playTone('square', freq, 0.1, 0.3);
+}
+
+function initCyberCanvas() {
+  stopCanvasAnimation();
+  const cvs = document.getElementById('cyberCanvas');
+  if (!cvs) return;
+  let { ctx, width, height } = setupHiDPICanvas(cvs, cvs.clientWidth || 800, cvs.clientHeight || 180);
+  let bars = Array.from({length: 30}, () => Math.random() * height);
+  function draw() {
+    if (currentActiveView !== 'view-tram-anh') return;
+    const curW = cvs.clientWidth || 800;
+    const curH = cvs.clientHeight || 180;
+    if (Math.abs(curW - width) > 2 || Math.abs(curH - height) > 2) {
+      ({ ctx, width, height } = setupHiDPICanvas(cvs, curW, curH));
+    }
+    ctx.fillStyle = 'rgba(0, 0, 0, 0.2)';
+    ctx.fillRect(0, 0, width, height);
+    const barWidth = width / bars.length;
+    bars.forEach((h, i) => {
+      bars[i] += (Math.random() - 0.5) * 15;
+      bars[i] = Math.max(10, Math.min(height - 10, bars[i]));
+      ctx.fillStyle = i % 2 === 0 ? '#ff007f' : '#00ffcc';
+      ctx.fillRect(i * barWidth, height - bars[i], barWidth - 2, bars[i]);
+    });
+    activeCanvasAnimation = requestAnimationFrame(draw);
+  }
+  draw();
+}
+
+// Hồng Giang: Film Canvas
+function initFilmCanvas() {
+  stopCanvasAnimation();
+  const cvs = document.getElementById('filmCanvas');
+  if (!cvs) return;
+  let { ctx, width, height } = setupHiDPICanvas(cvs, cvs.clientWidth || 800, cvs.clientHeight || 160);
+  let offset = 0;
+  function draw() {
+    if (currentActiveView !== 'view-hong-giang') return;
+    const curW = cvs.clientWidth || 800;
+    const curH = cvs.clientHeight || 160;
+    if (Math.abs(curW - width) > 2 || Math.abs(curH - height) > 2) {
+      ({ ctx, width, height } = setupHiDPICanvas(cvs, curW, curH));
+    }
+    ctx.clearRect(0, 0, width, height);
+    offset = (offset + 1.5) % 80;
+    ctx.fillStyle = '#d4af37';
+    for (let x = -offset; x < width; x += 80) {
+      ctx.fillRect(x + 10, 10, 40, 25);
+      ctx.fillRect(x + 10, height - 35, 40, 25);
+      ctx.strokeStyle = '#444';
+      ctx.strokeRect(x, 0, 80, height);
+    }
+    activeCanvasAnimation = requestAnimationFrame(draw);
+  }
+  draw();
+}
+
+// Khánh Ngọc: Polaroid (chỉ chớp flash khi bấm nút chụp)
+function snapPolaroid(withFlash = true) {
+  const flash = document.getElementById('flashOverlay');
+  const card = document.getElementById('polaroidCard');
+  if (withFlash && flash) {
+    flash.style.opacity = '0.85';
+    setTimeout(() => { flash.style.opacity = '0'; }, 140);
+  }
+  if (card) {
+    card.classList.remove('polaroid-eject');
+    void card.offsetWidth;
+    card.classList.add('polaroid-eject');
+  }
+}
+
+// Bảo Linh: Painting Canvas (tối ưu hiệu năng, không dính nét khi rời cửa sổ)
+let artCanvasInitialized = false;
+function clearArtCanvas() {
+  const cvs = document.getElementById('artCanvas');
+  if (!cvs) return;
+  const ctx = cvs.getContext('2d');
+  ctx.save();
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.clearRect(0, 0, cvs.width, cvs.height);
+  ctx.restore();
+}
+
+function initArtCanvas() {
+  const cvs = document.getElementById('artCanvas');
+  if (!cvs) return;
+  const ctx = cvs.getContext('2d');
+  
+  function resizeArtCanvas() {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const targetW = Math.round(window.innerWidth * dpr);
+    const targetH = Math.round(window.innerHeight * dpr);
+    if (cvs.width === targetW && cvs.height === targetH) return;
+
+    let tempCanvas = null;
+    if (artCanvasInitialized && cvs.width > 0 && cvs.height > 0) {
+      tempCanvas = document.createElement('canvas');
+      tempCanvas.width = cvs.width;
+      tempCanvas.height = cvs.height;
+      tempCanvas.getContext('2d').drawImage(cvs, 0, 0);
+    }
+
+    cvs.width = targetW;
+    cvs.height = targetH;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+    if (tempCanvas) {
+      ctx.save();
+      ctx.setTransform(1, 0, 0, 1, 0, 0);
+      ctx.drawImage(tempCanvas, 0, 0);
+      ctx.restore();
+    }
+  }
+  resizeArtCanvas();
+
+  let drawing = false;
+  let lastPoint = null;
+  let colorIndex = 0;
+  const colors = ['#a855f7', '#6366f1', '#ec4899', '#38bdf8', '#facc15'];
+
+  function resetArtDrawing() {
+    drawing = false;
+    lastPoint = null;
+  }
+
+  function drawStroke(x, y) {
+    const rect = cvs.getBoundingClientRect();
+    const canvasX = x - rect.left;
+    const canvasY = y - rect.top;
+    const color = colors[colorIndex % colors.length];
+    colorIndex++;
+
+    ctx.lineCap = 'round';
+    ctx.lineJoin = 'round';
+
+    if (lastPoint) {
+      // Lớp hào quang nhẹ ngoài (không dùng shadowBlur để mượt trên di động)
+      ctx.save();
+      ctx.globalAlpha = 0.25;
+      ctx.strokeStyle = color;
+      ctx.lineWidth = 34;
+      ctx.beginPath();
+      ctx.moveTo(lastPoint.x, lastPoint.y);
+      ctx.lineTo(canvasX, canvasY);
+      ctx.stroke();
+      ctx.restore();
+
+      // Lõi nét vẽ chính
+      ctx.strokeStyle = color;
+      ctx.lineWidth = 18;
+      ctx.beginPath();
+      ctx.moveTo(lastPoint.x, lastPoint.y);
+      ctx.lineTo(canvasX, canvasY);
+      ctx.stroke();
+    } else {
+      ctx.save();
+      ctx.globalAlpha = 0.25;
+      ctx.fillStyle = color;
+      ctx.beginPath();
+      ctx.arc(canvasX, canvasY, 17, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+
+      ctx.fillStyle = color;
+      ctx.beginPath();
+      ctx.arc(canvasX, canvasY, 9, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    lastPoint = { x: canvasX, y: canvasY };
+  }
+
+  if (!artCanvasInitialized) {
+    artCanvasInitialized = true;
+    cvs.addEventListener('mousedown', (e) => {
+      if (e.button !== 0) return;
+      drawing = true;
+      lastPoint = null;
+      drawStroke(e.clientX, e.clientY);
+    });
+    window.addEventListener('mouseup', resetArtDrawing);
+    window.addEventListener('blur', resetArtDrawing);
+    document.addEventListener('mouseleave', resetArtDrawing);
+    cvs.addEventListener('mousemove', (e) => {
+      if (drawing) drawStroke(e.clientX, e.clientY);
+    });
+    cvs.addEventListener('touchstart', (e) => {
+      drawing = true;
+      lastPoint = null;
+      if (e.touches.length > 0) drawStroke(e.touches[0].clientX, e.touches[0].clientY);
+    }, { passive: true });
+    cvs.addEventListener('touchend', resetArtDrawing);
+    cvs.addEventListener('touchcancel', resetArtDrawing);
+    cvs.addEventListener('touchmove', (e) => {
+      if (drawing && e.touches.length > 0) {
+        drawStroke(e.touches[0].clientX, e.touches[0].clientY);
+      }
+    }, { passive: true });
+  }
+}
+
+// Phúc Khang: Bio & Guitar
+function pluckGuitarString(freq, el) {
+  playTone('triangle', freq, 0.2, 0.8);
+  if (el) {
+    el.classList.remove('guitar-plucked');
+    void el.offsetWidth;
+    el.classList.add('guitar-plucked');
+  }
+}
+
+function initBioCanvas() {
+  stopCanvasAnimation();
+  const cvs = document.getElementById('bioCanvas');
+  if (!cvs) return;
+  let { ctx, width, height } = setupHiDPICanvas(cvs, window.innerWidth, window.innerHeight);
+  let t = 0;
+  function draw() {
+    if (currentActiveView !== 'view-phuc-khang') return;
+    if (Math.abs(window.innerWidth - width) > 2 || Math.abs(window.innerHeight - height) > 2) {
+      ({ ctx, width, height } = setupHiDPICanvas(cvs, window.innerWidth, window.innerHeight));
+    }
+    ctx.fillStyle = 'rgba(6, 18, 11, 0.2)';
+    ctx.fillRect(0, 0, width, height);
+    t += 0.03;
+    for (let x = 0; x < width; x += 30) {
+      const y1 = height / 2 + Math.sin(x * 0.01 + t) * 60;
+      const y2 = height / 2 - Math.sin(x * 0.01 + t) * 60;
+      ctx.beginPath();
+      ctx.arc(x, y1, 4, 0, Math.PI * 2);
+      ctx.fillStyle = '#10b981';
+      ctx.fill();
+      ctx.beginPath();
+      ctx.arc(x, y2, 4, 0, Math.PI * 2);
+      ctx.fillStyle = '#34d399';
+      ctx.fill();
+      if (x % 60 === 0) {
+        ctx.beginPath();
+        ctx.moveTo(x, y1);
+        ctx.lineTo(x, y2);
+        ctx.strokeStyle = 'rgba(16, 185, 129, 0.2)';
+        ctx.stroke();
+      }
+    }
+    activeCanvasAnimation = requestAnimationFrame(draw);
+  }
+  draw();
+}
+
+// Xử lý trình phát YouTube ở Bài 11 Vận dụng (tránh lỗi Error 153 khi mở file HTML trực tiếp qua giao thức file://)
+function initBai11YoutubePlayer() {
+  const box = document.getElementById('bai11-youtube-box');
+  if (!box) return;
+  const isLocalOrOpaque = window.location.protocol === 'file:' || window.location.origin === 'null';
+  if (isLocalOrOpaque) {
+    box.innerHTML = `
+      <a href="https://youtu.be/8dywenCWPI0?si=cYHebt7MZw-AsTSr" target="_blank" rel="noopener noreferrer" class="group relative block w-full h-full overflow-hidden no-underline" aria-label="Mở video trên YouTube">
+        <img src="https://i.ytimg.com/vi/8dywenCWPI0/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/8dywenCWPI0/hqdefault.jpg';" alt="シネマ / Ayase (self cover) - YouTube" class="w-full h-full object-cover opacity-85 group-hover:scale-105 group-hover:opacity-95 transition-all duration-300">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-black/40 flex flex-col items-center justify-center p-4 text-center">
+          <div class="w-16 h-11 rounded-2xl bg-red-600 group-hover:bg-red-500 flex items-center justify-center shadow-xl transition-transform group-hover:scale-110 mb-3">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="#ffffff"><polygon points="9.5 7.5 16.5 12 9.5 16.5 9.5 7.5"></polygon></svg>
+          </div>
+          <span class="text-white font-bold text-sm sm:text-base drop-shadow">Nhấn để phát trên YouTube ↗</span>
+          <span class="text-gray-200 text-xs mt-1 max-w-md drop-shadow">Trình duyệt chặn nhúng trực tiếp khi mở tệp HTML cục bộ (file://) để tránh lỗi Error 153.</span>
+        </div>
+      </a>
+    `;
+  }
+}
+initBai11YoutubePlayer();
+
+// Cập nhật kích thước canvas nghệ thuật khi xoay/thay đổi kích thước màn hình
+window.addEventListener('resize', () => {
+  if (currentActiveView === 'view-bao-linh') initArtCanvas();
+});
+</script>
+</body>
+</html>
