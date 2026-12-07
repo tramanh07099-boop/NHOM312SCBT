@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b22">
+<meta name="description" content="Không gian học tập số của Nhóm 3 — Lớp 12S: Trọn bộ 11 bài giải Tin học 12 chi tiết cùng 5 trang cá nhân tương tác sáng tạo.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:site_name" content="Nhóm 3 | Lớp 12S">
+<meta property="og:title" content="Nhóm 3 | Lớp 12S — Study Hub & Không gian Sáng tạo">
+<meta property="og:description" content="Khám phá trọn bộ 11 bài giải Tin học 12 (Luyện tập & Vận dụng) và trải nghiệm 5 trang cá nhân tương tác riêng của Nhóm 3 — Lớp 12S.">
+<meta property="og:image" content="https://cdn.phototourl.com/member/2026-10-27-ca7e1593-30fe-403a-8821-c168596a6f12.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nhóm 3 | Lớp 12S — Study Hub & Không gian Sáng tạo">
+<meta name="twitter:description" content="Trọn bộ 11 bài giải Tin học 12 chi tiết và 5 không gian cá nhân tương tác riêng của Nhóm 3 — Lớp 12S.">
+<meta name="twitter:image" content="https://cdn.phototourl.com/member/2026-10-27-ca7e1593-30fe-403a-8821-c168596a6f12.jpg">
+<title>Nhóm 3 | Lớp 12S</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%236366f1'/%3E%3Cstop offset='50%25' stop-color='%23a855f7'/%3E%3Cstop offset='100%25' stop-color='%23ec4899'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23fff' font-size='34' font-family='sans-serif'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<link id="memberFontsLink" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Comfortaa:wght@600;700&family=Patrick+Hand&family=Press+Start+2P&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Comfortaa:wght@600;700&family=Patrick+Hand&family=Press+Start+2P&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet"></noscript>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+<div class="aurora-bg">
+  <div class="aurora-orb orb-indigo"></div>
+  <div class="aurora-orb orb-violet"></div>
+  <div class="aurora-orb orb-cyan"></div>
+  <div class="aurora-orb orb-pink"></div>
+</div>
+<canvas id="homeSpaceCanvas" aria-hidden="true"></canvas>
+<div class="grid-overlay"></div>
+
+<div class="back-btn-bar">
+  <button type="button" class="btn-back" aria-label="Quay lại trang chủ" onclick="showHomeView()">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+    <span>Về Trang Chủ</span>
+  </button>
+</div>
+
+<!-- ==========================================================================
+     TRANG CHỦ (HOME VIEW)
+     ========================================================================== -->
+<div id="view-home" class="view-screen active">
+  <header class="glass-nav">
+    <nav class="nav-inner" aria-label="Điều hướng chính">
+      <a class="brand-logo" href="#top" data-scroll-target="top">
+        <span class="brand-badge">✦</span>
+        <span>NHÓM 3 <span class="brand-slash">/</span> 12S</span>
+      </a>
+      <div class="nav-menu">
+        <a class="nav-link" href="#baitap" data-scroll-target="baitap">📚 Bài tập</a>
+        <a class="nav-link" href="#thanhvien" data-scroll-target="thanhvien">🚀 Thành viên</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero-stage">
+      <section class="hero-container">
+        <div>
+          <span class="pill-badge">
+            <span class="pulse-dot"></span>
+            <span>Cùng học · Cùng sáng tạo · Lớp 12S</span>
+          </span>
+          <h1 class="hero-title">
+            Xin chào,<br>chúng mình là <span class="gradient-text">Nhóm 3.</span>
+          </h1>
+          <p class="hero-desc">
+            Không gian học tập số của tập thể <strong>Nhóm 3 — Lớp 12S</strong>. Khám phá trọn bộ 11 bài giải Tin học chi tiết và trải nghiệm không gian riêng đầy màu sắc của 5 thành viên!
+          </p>
+          <div class="hero-cta-group">
+            <a class="btn-glow-primary" href="#baitap" data-scroll-target="baitap">
+              <span>Khám phá 11 bài tập</span>
+              <span>↗</span>
+            </a>
+            <a class="btn-glass-secondary" href="#thanhvien" data-scroll-target="thanhvien">
+              <span>✨ Gặp gỡ 5 thành viên</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Thẻ giới thiệu Nhóm 3 lớp 12S">
+          <div class="orbit-ring"></div>
+          <span class="floating-chip chip-ai">✦ AI & Công nghệ</span>
+          <span class="floating-chip chip-html">◈ HTML5 & Web</span>
+          <span class="floating-chip chip-net">⚡ Mạng Máy Tính</span>
+          <div class="tilt-card" id="heroTiltCard">
+            <div class="tilt-card-header">
+              <div class="tilt-icon">✦</div>
+              <span class="tilt-tag">12S • STUDY HUB</span>
+            </div>
+            <h2>Nhóm 3</h2>
+            <p>Lớp 12S · Học tập & Sáng tạo cùng nhau</p>
+            <div class="avatar-stack" id="heroAvatarStack"></div>
+            <div class="tilt-card-footer">
+              <span>Đội hình nhóm</span>
+              <strong>05 thành viên ↗</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="bento-stats">
+        <div class="stat-pill">
+          <div class="stat-emoji">🎓</div>
+          <div class="stat-info"><strong>Lớp 12S</strong><span>Tập thể đoàn kết</span></div>
+        </div>
+        <div class="stat-pill">
+          <div class="stat-emoji">📘</div>
+          <div class="stat-info">
+            <div class="stat-title-row">
+              <strong id="lessonProgressStat">11 Bài Học</strong>
+              <button type="button" id="resetProgressBtn" onclick="resetVisitedLessons()" class="btn-reset-progress hidden" title="Đặt lại tiến độ bài đã xem">↺ Đặt lại</button>
+            </div>
+            <span>Đầy đủ Luyện tập & Vận dụng</span>
+          </div>
+        </div>
+        <div class="stat-pill">
+          <div class="stat-emoji">⚡</div>
+          <div class="stat-info"><strong>5 Thành Viên</strong><span>5 không gian tương tác riêng</span></div>
+        </div>
+      </div>
+    </div>
+
+    <section class="main-section" id="baitap">
+      <div class="section-top">
+        <div>
+          <span class="section-kicker">✦ Learning Corner</span>
+          <h2 class="section-heading">Kho bài giải Tin học 12</h2>
+          <p class="section-sub">Chọn bài số mấy để mở xem lời giải chi tiết hoặc tìm nhanh theo số bài, tên bài.</p>
+        </div>
+        <div class="search-box">
+          <span class="search-icon">⌕</span>
+          <input id="searchInput" type="search" placeholder="Tìm theo số bài hoặc tên bài..." aria-label="Tìm bài tập">
+        </div>
+      </div>
+
+      <div class="assignments-grid" id="assignmentGrid"></div>
+
+      <div class="empty-box" id="emptyState" role="status" aria-live="polite">
+        <div>Không tìm thấy bài tập phù hợp. Thử tìm “Bài 1”, “Bài 7”, “Trí tuệ nhân tạo”, “HTML” hoặc xóa từ khóa nhé!</div>
+        <button type="button" id="clearSearchBtn" class="btn-clear-search">✕ Xóa từ khóa</button>
+      </div>
+    </section>
+
+    <section class="main-section team-section" id="thanhvien">
+      <div class="section-top">
+        <div>
+          <span class="section-kicker">✦ Meet The Squad</span>
+          <h2 class="section-heading">Thành viên Nhóm 3</h2>
+          <p class="section-sub">Nhấn vào từng thành viên để khám phá trang cá nhân tương tác riêng nhé!</p>
+        </div>
+      </div>
+
+      <div class="members-grid" id="membersGrid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <strong class="footer-title">✦ Nhóm 3 · Lớp 12S</strong>
+        <p class="footer-sub">Học cùng nhau, sáng tạo cùng nhau, tiến bộ cùng nhau.</p>
+      </div>
+      <a class="btn-top" href="#top" data-scroll-target="top">↑ Về đầu trang</a>
+    </div>
+  </footer>
+</div>
+
+<!-- ==========================================================================
+     11 BÀI HỌC TIN HỌC 12 (LAZY-RENDER KHI MỞ TỪNG BÀI TỪ ASSIGNMENTS_DATA)
+     ========================================================================== -->
+<div id="lessonViewsContainer"></div>
+
+<!-- ==========================================================================
+     TRANG CÁ NHÂN 1: TRÂM ANH — CYBERPUNK ARCADE
+     ========================================================================== -->
+<div id="view-tram-anh" class="view-screen member-view-screen">
+  <div class="arcade-cabinet">
+    <div class="scanline"></div>
+    <div class="arcade-inner">
+      <div class="cyber-topbar">
+        <div class="cyber-status" id="cyberStatusLabel">● EQUALIZER LIVE</div>
+        <div class="cyber-score-group" aria-live="polite">
+          <span class="cyber-score" id="cyberScoreDisplay">SCORE: 0</span>
+          <span id="cyberComboBadge" class="cyber-combo hidden">COMBO x1</span>
+        </div>
+        <button type="button" onclick="toggleCyberGameMode()" id="cyberModeBtn" class="cyber-mode-btn">🎮 CHƠI GAME</button>
+      </div>
+
+      <canvas id="cyberCanvas" aria-label="Màn hình equalizer và mini-game arcade" class="cyber-canvas"></canvas>
+
+      <div class="cyber-profile-grid">
+        <div class="cyber-avatar-card">
+          <img class="member-avatar-img cyber-avatar" data-member-key="tram-anh" alt="Trâm Anh">
+          <h2 class="cyber-member-name" id="tramAnhDisplayName">TRÂM ANH</h2>
+          <span class="cyber-member-badge" id="tramAnhBadge">THÀNH VIÊN</span>
+        </div>
+
+        <div class="cyber-stats-card" id="tramAnhStatsContainer"></div>
+      </div>
+
+      <div class="cyber-piano-bar">
+        <div class="cyber-keys-group">
+          <button type="button" class="arcade-btn key-do" onclick="playCyberNote(261.63)">DO</button>
+          <button type="button" class="arcade-btn key-re" onclick="playCyberNote(293.66)">RE</button>
+          <button type="button" class="arcade-btn key-mi" onclick="playCyberNote(329.63)">MI</button>
+          <button type="button" class="arcade-btn key-fa" onclick="playCyberNote(349.23)">FA</button>
+          <button type="button" class="arcade-btn key-sol" onclick="playCyberNote(392.00)">SOL</button>
+          <button type="button" class="arcade-btn key-la" onclick="playCyberNote(440.00)">LA</button>
+          <button type="button" class="arcade-btn key-si" onclick="playCyberNote(493.88)">SI</button>
+          <button type="button" class="arcade-btn key-do2" onclick="playCyberNote(523.25)">DO+</button>
+        </div>
+        <button type="button" onclick="playCyberMelody()" class="cyber-melody-btn">▶ GIAI ĐIỆU 8-BIT</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==========================================================================
+     TRANG CÁ NHÂN 2: HỒNG GIANG — HOLLYWOOD PREMIERE SHOWCASE
+     ========================================================================== -->
+<div id="view-hong-giang" class="view-screen member-view-screen">
+  <div class="projector-beam" id="projectorBeam"></div>
+  <div class="cinema-container">
+    <div class="cinema-header">
+      <span class="cinema-kicker">WORLD PREMIERE SHOWCASE</span>
+      <h2 class="cinema-title" id="hongGiangDisplayName">LÊ VÕ HỒNG GIANG</h2>
+      <p class="cinema-subtitle" id="hongGiangBadge">THÀNH VIÊN • DIRECTOR'S CUT</p>
+    </div>
+
+    <div class="film-canvas-wrap" id="filmWrapCard">
+      <div class="cinema-controls">
+        <div class="cinema-grades">
+          <button type="button" onclick="setCinemaGrade('gold')" class="grade-btn grade-btn-gold">✨ Gold</button>
+          <button type="button" onclick="setCinemaGrade('noir')" class="grade-btn grade-btn-noir">🎬 Noir</button>
+          <button type="button" onclick="setCinemaGrade('sunset')" class="grade-btn grade-btn-sunset">🌅 Sunset</button>
+        </div>
+        <button type="button" onclick="clapActionScene()" class="cinema-action-btn">
+          <span id="clapperIcon" class="clapper-arm">🎬</span>
+          <span id="cinemaActionLabel">ACTION! Chiếu rạp</span>
+        </button>
+      </div>
+
+      <canvas id="filmCanvas" aria-label="Cuộn phim trình chiếu" class="cinema-film-canvas"></canvas>
+
+      <div class="cinema-profile-grid">
+        <div class="cinema-poster">
+          <img class="member-avatar-img cinema-poster-img" data-member-key="hong-giang" alt="Hồng Giang">
+          <div class="cinema-poster-shade"></div>
+          <span class="cinema-ticket-badge" id="cinemaTicketBadge">STARRING • 12S</span>
+        </div>
+
+        <div class="cinema-ticket-card" id="hongGiangTicketContainer"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==========================================================================
+     TRANG CÁ NHÂN 3: KHÁNH NGỌC — VINTAGE POLAROID STUDIO
+     ========================================================================== -->
+<div id="view-khanh-ngoc" class="view-screen member-view-screen">
+  <div class="flash-overlay" id="flashOverlay"></div>
+  <div class="polaroid-container">
+    <h2 class="polaroid-heading" id="khanhNgocDisplayName">Phan Hoàng Khánh Ngọc</h2>
+    <p class="polaroid-subheading" id="khanhNgocBadge">Thành viên • Vintage Polaroid Studio</p>
+
+    <div class="polaroid-toolbar">
+      <button type="button" onclick="snapPolaroid(true)" class="polaroid-snap-btn">
+        📸 Chụp Polaroid
+      </button>
+      <button type="button" onclick="cyclePolaroidFilter()" id="polaroidFilterBtn" class="polaroid-filter-btn">
+        🎞️ Màu phim: Gốc
+      </button>
+    </div>
+
+    <div>
+      <div id="polaroidCard" class="polaroid-card polaroid-eject">
+        <div role="button" tabindex="0" aria-label="Chạm vào ảnh để thả sticker" onclick="burstKhanhNgocStickers(true)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();burstKhanhNgocStickers(true);}" class="polaroid-photo-wrap" title="Chạm vào ảnh để thả sticker!">
+          <img id="polaroidPhoto" data-member-key="khanh-ngoc" class="member-avatar-img polaroid-photo" alt="Khánh Ngọc">
+          <span class="polaroid-tap-badge">💖 Chạm ảnh</span>
+        </div>
+
+        <input id="polaroidCaptionInput" type="text" value="Khánh Ngọc ✨" maxlength="32" aria-label="Chữ ký trên ảnh Polaroid" oninput="updateKhanhNgocCaption()" class="polaroid-caption-input">
+        <p class="polaroid-film-label" id="polaroidFilmLabel">Captured on 27/10/2009 • Original Film</p>
+
+        <div class="polaroid-details-box" id="khanhNgocDetailsBox"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==========================================================================
+     TRANG CÁ NHÂN 4: BẢO LINH — STARRY NIGHT DIGITAL ATELIER
+     ========================================================================== -->
+<div id="view-bao-linh" class="view-screen member-view-screen">
+  <canvas id="artCanvas" aria-label="Bảng vẽ kỹ thuật số nền trời đêm"></canvas>
+  <div class="art-container">
+    <div id="artFloatingToolbar" class="art-floating-toolbar hidden">
+      <button type="button" onclick="cycleArtBrush()" id="artBrushBtnFloating" class="art-btn art-btn-purple">🖌️ Cọ vẽ: Ngân Hà</button>
+      <button type="button" onclick="toggleArtCardVisibility()" class="art-btn art-btn-indigo">👁️ Hiện khung</button>
+      <button type="button" onclick="clearArtCanvas()" class="art-btn art-btn-slate">🗑️ Xóa tranh</button>
+    </div>
+
+    <div id="artProfileCard" class="art-profile-card">
+      <div class="art-avatar-frame">
+        <img class="member-avatar-img art-avatar" data-member-key="bao-linh" alt="Bảo Linh">
+      </div>
+      <h2 class="art-title" id="baoLinhDisplayName">ĐẶNG BẢO LINH</h2>
+      <span class="art-badge" id="baoLinhBadge">THÀNH VIÊN • ART STUDIO</span>
+
+      <div class="art-details-box" id="baoLinhDetailsBox"></div>
+
+      <div class="art-controls">
+        <span class="art-hint">🖌️ Chạm & kéo trên nền trời đêm xung quanh để vẽ:</span>
+        <button type="button" onclick="cycleArtBrush()" id="artBrushBtn" class="art-btn art-btn-gradient">🖌️ Cọ vẽ: Ngân Hà</button>
+        <button type="button" onclick="toggleArtCardVisibility()" class="art-btn art-btn-soft">👁️ Ẩn khung</button>
+        <button type="button" onclick="clearArtCanvas()" class="art-btn art-btn-dark">🗑️ Xóa tranh</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==========================================================================
+     TRANG CÁ NHÂN 5: PHÚC KHANG — 3D DNA DOUBLE HELIX & 6-STRING GUITAR
+     ========================================================================== -->
+<div id="view-phuc-khang" class="view-screen member-view-screen">
+  <canvas id="bioCanvas" aria-hidden="true"></canvas>
+  <div class="bio-container">
+    <div class="bio-card">
+      <div class="bio-header">
+        <div>
+          <span class="bio-badge" id="phucKhangBadge">👑 NHÓM TRƯỞNG NHÓM 3</span>
+          <h2 class="bio-title" id="phucKhangDisplayName">NGUYỄN TỐNG PHÚC KHANG</h2>
+        </div>
+        <img class="member-avatar-img bio-avatar" data-member-key="phuc-khang" alt="Phúc Khang">
+      </div>
+
+      <div class="guitar-box">
+        <div class="guitar-toolbar">
+          <div class="guitar-status-group">
+            <span class="guitar-title">🎸 GUITAR</span>
+            <span id="guitarLastPlayedLabel" aria-live="polite" class="guitar-played-pill">Sẵn sàng</span>
+          </div>
+          <div class="guitar-chords">
+            <button type="button" onclick="strumChordPreset([98.00, 123.47, 146.83, 196.00, 246.94, 392.00], 'Hợp âm G')" class="chord-btn">G</button>
+            <button type="button" onclick="strumChordPreset([130.81, 164.81, 196.00, 261.63, 329.63], 'Hợp âm C', [1, 2, 3, 4, 5])" class="chord-btn">C</button>
+            <button type="button" onclick="strumChordPreset([82.41, 123.47, 164.81, 196.00, 246.94, 329.63], 'Hợp âm Em')" class="chord-btn">Em</button>
+          </div>
+        </div>
+        <div class="guitar-strings-list" id="guitarStringsBox"></div>
+      </div>
+
+      <div class="bio-details-box" id="phucKhangDetailsBox"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal xem ảnh tham chiếu Bài 8 (có dự phòng SVG khi chạy offline không kèm thư mục images/) -->
+<div id="refImageModal" class="ref-modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="refImageModalTitle" onclick="if(event.target===this)closeRefImageModal()">
+  <div class="ref-modal-dialog">
+    <div class="ref-modal-header">
+      <h3 id="refImageModalTitle" class="ref-modal-title">Hình ảnh tham chiếu — Bài 8 (Vận dụng 2)</h3>
+      <button type="button" id="refImageCloseBtn" onclick="closeRefImageModal()" aria-label="Đóng xem trước" class="ref-modal-close">✕ Đóng</button>
+    </div>
+    <div class="ref-modal-frame">
+      <img id="refImagePreviewImg" alt="Kết quả định dạng văn bản tham chiếu Bài 8" class="ref-modal-img">
+    </div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
